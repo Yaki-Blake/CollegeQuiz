@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#1C7A63</color>
+    <color name="brand_dark">#14604D</color>
+    <color name="brand_soft">#E4F2EC</color>
+    <color name="bg">#F5F8F6</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text">#1A2B26</color>
+    <color name="text_sub">#6B8079</color>
+    <color name="line">#E3EBE7</color>
+    <color name="ok">#1C8C5F</color>
+    <color name="wrong">#C7443C</color>
+    <color name="cell_todo">#D9E2DE</color>
+    <color name="cell_brushed">#EDF2F0</color>
+    <color name="accent">#F2B23C</color>
+    <color name="white">#FFFFFF</color>
+</resources>

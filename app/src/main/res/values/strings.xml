@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">刷你个头</string>
+    <string name="bank_name">题库</string>
+    <string name="tab_bank">题库</string>
+    <string name="home_subtitle">题库</string>
+    <string name="btn_exam">模拟考试</string>
+    <string name="btn_practice">开始刷题</string>
+    <string name="btn_import">导入题库（JSON）</string>
+    <string name="btn_reset_bank">恢复内置题库</string>
+    <string name="bank_loading">正在读取题库…</string>
+    <string name="setup_title">组卷</string>
+    <string name="setup_types">题型</string>
+    <string name="setup_count">每组题数</string>
+    <string name="start">开始</string>
+    <string name="submit">交卷</string>
+    <string name="prev">上一题</string>
+    <string name="next">下一题</string>
+    <string name="confirm">确认答案</string>
+    <string name="no_analysis">题库暂无解析</string>
+    <string name="your_answer">你的答案</string>
+    <string name="right_answer">正确答案</string>
+    <string name="retry">再答一次</string>
+</resources>

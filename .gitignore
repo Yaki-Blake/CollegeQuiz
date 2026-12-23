@@ -1,0 +1,41 @@
+# Gradle / Android build artifacts
+.gradle/
+build/
+.kotlin/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Secrets / local signing config (never commit)
+keystore/
+*.jks
+keystore.properties
+
+# Release outputs (APKs go to GitHub Release assets, not git)
+dist/
+.local/
+
+# Backups and temp
+*.bak
+*.bak-*
+app/src.bak-*/
+题库母版/
+演示工程/
+tools/
+
+# UI hierarchy dumps / debug artifacts
+ui.xml
+build_ui.xml
+
+# misc
+*.log
+.DS_Store
+
+
