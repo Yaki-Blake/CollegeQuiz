@@ -11,7 +11,12 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      1
+    ],
+    "duplicateCount": 1,
+    "seq": 1
   },
   {
     "id": 2,
@@ -25,7 +30,12 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      2
+    ],
+    "duplicateCount": 1,
+    "seq": 2
   },
   {
     "id": 3,
@@ -39,7 +49,12 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      3
+    ],
+    "duplicateCount": 1,
+    "seq": 3
   },
   {
     "id": 4,
@@ -53,7 +68,12 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      4
+    ],
+    "duplicateCount": 1,
+    "seq": 4
   },
   {
     "id": 5,
@@ -65,7 +85,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      5
+    ],
+    "duplicateCount": 1,
+    "seq": 5
   },
   {
     "id": 6,
@@ -79,7 +104,12 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      6
+    ],
+    "duplicateCount": 1,
+    "seq": 6
   },
   {
     "id": 7,
@@ -93,7 +123,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      7
+    ],
+    "duplicateCount": 1,
+    "seq": 7
   },
   {
     "id": 8,
@@ -107,7 +142,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      8
+    ],
+    "duplicateCount": 1,
+    "seq": 8
   },
   {
     "id": 9,
@@ -121,7 +161,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      9
+    ],
+    "duplicateCount": 1,
+    "seq": 9
   },
   {
     "id": 10,
@@ -135,7 +180,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      10
+    ],
+    "duplicateCount": 1,
+    "seq": 10
   },
   {
     "id": 11,
@@ -149,7 +199,12 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      11
+    ],
+    "duplicateCount": 1,
+    "seq": 11
   },
   {
     "id": 12,
@@ -163,7 +218,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      12
+    ],
+    "duplicateCount": 1,
+    "seq": 12
   },
   {
     "id": 13,
@@ -177,7 +237,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      13
+    ],
+    "duplicateCount": 1,
+    "seq": 13
   },
   {
     "id": 14,
@@ -191,7 +256,12 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      14
+    ],
+    "duplicateCount": 1,
+    "seq": 14
   },
   {
     "id": 15,
@@ -205,7 +275,12 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      15
+    ],
+    "duplicateCount": 1,
+    "seq": 15
   },
   {
     "id": 16,
@@ -219,7 +294,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      16
+    ],
+    "duplicateCount": 1,
+    "seq": 16
   },
   {
     "id": 17,
@@ -233,7 +313,12 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      17
+    ],
+    "duplicateCount": 1,
+    "seq": 17
   },
   {
     "id": 18,
@@ -247,7 +332,12 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      18
+    ],
+    "duplicateCount": 1,
+    "seq": 18
   },
   {
     "id": 19,
@@ -261,7 +351,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      19
+    ],
+    "duplicateCount": 1,
+    "seq": 19
   },
   {
     "id": 20,
@@ -275,7 +370,12 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      20
+    ],
+    "duplicateCount": 1,
+    "seq": 20
   },
   {
     "id": 21,
@@ -289,28 +389,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      21
+    ],
+    "duplicateCount": 1,
+    "seq": 21
   },
   {
     "id": 22,
-    "type": "single",
-    "question": "国家经济是国防的()",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 23,
-    "type": "single",
-    "question": "《孙子兵法》作者是()。",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 24,
     "type": "single",
     "question": "《吕氏春秋》中“兵苟义,攻伐亦可,救守亦可。兵不义,攻伐不可,救守不可”这段话,是在评论()。",
     "options": [
@@ -321,10 +408,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      24
+    ],
+    "duplicateCount": 1,
+    "seq": 22
   },
   {
-    "id": 25,
+    "id": 23,
     "type": "single",
     "question": "叙利亚和以色列之间的贝卡谷地之战发生的时间是()。",
     "options": [
@@ -335,19 +427,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      25
+    ],
+    "duplicateCount": 1,
+    "seq": 23
   },
   {
-    "id": 26,
-    "type": "single",
-    "question": "中国人民解放军海军首任司令员是()。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 27,
+    "id": 24,
     "type": "single",
     "question": "《战争论》作者是()。",
     "options": [
@@ -358,10 +446,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      27
+    ],
+    "duplicateCount": 1,
+    "seq": 24
   },
   {
-    "id": 28,
+    "id": 25,
     "type": "single",
     "question": "新军事革命以()技术为核心。",
     "options": [
@@ -372,19 +465,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      28
+    ],
+    "duplicateCount": 1,
+    "seq": 25
   },
   {
-    "id": 29,
-    "type": "single",
-    "question": "国防是随着（ ）",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 30,
+    "id": 26,
     "type": "single",
     "question": "总体国家安全观,以()为保障。",
     "options": [
@@ -395,37 +484,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      30
+    ],
+    "duplicateCount": 1,
+    "seq": 26
   },
   {
-    "id": 31,
-    "type": "single",
-    "question": "八一南昌起义的时间()。",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 32,
-    "type": "single",
-    "question": "国家为了保障人民群众的生命和财产安全而组织和进行的防备敌人空袭、消除空袭后果等一系列活动是()。",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 33,
-    "type": "single",
-    "question": "科索沃战争发生在( )",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 34,
+    "id": 27,
     "type": "single",
     "question": "中华人民共和国武装力量属于（ ）。",
     "options": [
@@ -436,10 +503,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      34
+    ],
+    "duplicateCount": 1,
+    "seq": 27
   },
   {
-    "id": 35,
+    "id": 28,
     "type": "single",
     "question": "公民（ ）放弃依法享有的国防权利。",
     "options": [
@@ -448,10 +520,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      35
+    ],
+    "duplicateCount": 1,
+    "seq": 28
   },
   {
-    "id": 36,
+    "id": 29,
     "type": "single",
     "question": "我国男性公民按规定进行兵役登记的年龄是年满18周岁，女性公民依法进行兵役登记的年龄是（ ）。",
     "options": [
@@ -462,10 +539,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      36
+    ],
+    "duplicateCount": 1,
+    "seq": 29
   },
   {
-    "id": 37,
+    "id": 30,
     "type": "single",
     "question": "()千克的铀-235或钚-239若完全裂变,总计可释放约2万吨TNT当量的核能。",
     "options": [
@@ -476,10 +558,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      37
+    ],
+    "duplicateCount": 1,
+    "seq": 30
   },
   {
-    "id": 38,
+    "id": 31,
     "type": "single",
     "question": "()系统是现代作战中不可缺少的重要军事信息系统,是综合电子信息系统的“神经网络”,是国家和军队的重要基础信息设施,承担着信息传送的任务。",
     "options": [
@@ -490,10 +577,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      38
+    ],
+    "duplicateCount": 1,
+    "seq": 31
   },
   {
-    "id": 39,
+    "id": 32,
     "type": "single",
     "question": "机械化战争作战方式的本质是()和机动力的运用。",
     "options": [
@@ -504,19 +596,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      39
+    ],
+    "duplicateCount": 1,
+    "seq": 32
   },
   {
-    "id": 40,
-    "type": "single",
-    "question": "总体国家安全观,以()",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 41,
+    "id": 33,
     "type": "single",
     "question": "中国第一个自由贸易试验区设立于()。",
     "options": [
@@ -527,10 +615,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      41
+    ],
+    "duplicateCount": 1,
+    "seq": 33
   },
   {
-    "id": 42,
+    "id": 34,
     "type": "single",
     "question": "我国的国家安全战略目标据此可以分为三个层次,即()、地区目标和外围目标。",
     "options": [
@@ -541,10 +634,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      42
+    ],
+    "duplicateCount": 1,
+    "seq": 34
   },
   {
-    "id": 43,
+    "id": 35,
     "type": "single",
     "question": "中华人民共和国宪法规定:“中华人民共和国的武装力量属于()”。",
     "options": [
@@ -555,19 +653,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      43
+    ],
+    "duplicateCount": 1,
+    "seq": 35
   },
   {
-    "id": 44,
-    "type": "single",
-    "question": "美国与()、澳大利亚、加拿大等国构筑了名为“梯队”的信号侦察系统,中国军队的无线电通信、雷达、导弹、火箭发射、核武器等是其侦察的主要目标。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 45,
+    "id": 36,
     "type": "single",
     "question": "在信息化战争中,()系统是获取信息优势的前提和基础。",
     "options": [
@@ -578,10 +672,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      45
+    ],
+    "duplicateCount": 1,
+    "seq": 36
   },
   {
-    "id": 46,
+    "id": 37,
     "type": "single",
     "question": "在()时代的武器发展主要是通过加大毁伤力和机动速度来增大作战效能的。",
     "options": [
@@ -592,10 +691,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      46
+    ],
+    "duplicateCount": 1,
+    "seq": 37
   },
   {
-    "id": 47,
+    "id": 38,
     "type": "single",
     "question": "下列选项中是春秋战国时期军事法规的是()。",
     "options": [
@@ -606,19 +710,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      47
+    ],
+    "duplicateCount": 1,
+    "seq": 38
   },
   {
-    "id": 48,
-    "type": "single",
-    "question": "狭义上理解的军事革命即军事()",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 49,
+    "id": 39,
     "type": "single",
     "question": "国防动员的对象是()。",
     "options": [
@@ -629,10 +729,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      49
+    ],
+    "duplicateCount": 1,
+    "seq": 39
   },
   {
-    "id": 50,
+    "id": 40,
     "type": "single",
     "question": "我国古代国防形成的国防斗争策略是()。",
     "options": [
@@ -643,19 +748,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      50
+    ],
+    "duplicateCount": 1,
+    "seq": 40
   },
   {
-    "id": 51,
-    "type": "single",
-    "question": "提高国民经济动员能力,打牢动员的()",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 52,
+    "id": 41,
     "type": "single",
     "question": "()是维护国家安全的出发点和归宿,也是制定国家安全战略的根本遵循。",
     "options": [
@@ -666,19 +767,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      52
+    ],
+    "duplicateCount": 1,
+    "seq": 41
   },
   {
-    "id": 53,
-    "type": "single",
-    "question": "遭受核武器打击的国家是()。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 54,
+    "id": 42,
     "type": "single",
     "question": "2012年,()提出“亚太再平衡”战略并持续推进,逐步到位,牵动了周边国家与我国新一轮安全关系的互动。",
     "options": [
@@ -689,10 +786,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      54
+    ],
+    "duplicateCount": 1,
+    "seq": 42
   },
   {
-    "id": 55,
+    "id": 43,
     "type": "single",
     "question": "在人民军队的建设中,听党指挥是灵魂,决定军队建设的()方向。",
     "options": [
@@ -703,10 +805,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      55
+    ],
+    "duplicateCount": 1,
+    "seq": 43
   },
   {
-    "id": 56,
+    "id": 44,
     "type": "single",
     "question": "在信息化战争中,( )成为制胜的首要因素。",
     "options": [
@@ -717,10 +824,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      56
+    ],
+    "duplicateCount": 1,
+    "seq": 44
   },
   {
-    "id": 57,
+    "id": 45,
     "type": "single",
     "question": "香港回归是指中华人民共和国政府决定在()对香港恢复行使主权。",
     "options": [
@@ -731,10 +843,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      57
+    ],
+    "duplicateCount": 1,
+    "seq": 45
   },
   {
-    "id": 58,
+    "id": 46,
     "type": "single",
     "question": "日本政府在外交上推进(),大力强化与美国、韩国、澳大利亚、菲律宾、越南、印度等国安全合作。",
     "options": [
@@ -745,10 +862,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      58
+    ],
+    "duplicateCount": 1,
+    "seq": 46
   },
   {
-    "id": 59,
+    "id": 47,
     "type": "single",
     "question": "中国人民解放军海军发展战略要求()。",
     "options": [
@@ -759,10 +881,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      59
+    ],
+    "duplicateCount": 1,
+    "seq": 47
   },
   {
-    "id": 60,
+    "id": 48,
     "type": "single",
     "question": "对付武装入侵和武装暴乱最根本和最有效的是()。",
     "options": [
@@ -773,10 +900,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      60
+    ],
+    "duplicateCount": 1,
+    "seq": 48
   },
   {
-    "id": 61,
+    "id": 49,
     "type": "single",
     "question": "海上作战平台如果采用隐形技术,将能提高水面舰艇的()。",
     "options": [
@@ -787,10 +919,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      61
+    ],
+    "duplicateCount": 1,
+    "seq": 49
   },
   {
-    "id": 62,
+    "id": 50,
     "type": "single",
     "question": "中国共产党对军队绝对领导的根本原则和制度,发端于()。",
     "options": [
@@ -801,19 +938,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      62
+    ],
+    "duplicateCount": 1,
+    "seq": 50
   },
   {
-    "id": 63,
-    "type": "single",
-    "question": "地缘战略环境应包括地缘区位和(),",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 64,
+    "id": 51,
     "type": "single",
     "question": "我国最早使用信息化战争概念的是著名科学家是()。",
     "options": [
@@ -824,10 +957,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      64
+    ],
+    "duplicateCount": 1,
+    "seq": 51
   },
   {
-    "id": 65,
+    "id": 52,
     "type": "single",
     "question": "领土是一个国家立足的根本，领土之争实质就是争夺国家（ ），争夺国家的生存权和发展权。",
     "options": [
@@ -838,19 +976,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      65
+    ],
+    "duplicateCount": 1,
+    "seq": 52
   },
   {
-    "id": 66,
-    "type": "single",
-    "question": "我国坚持的战略方针是()。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 67,
+    "id": 53,
     "type": "single",
     "question": "按照国防动员的(),可分为分区动员和跨区动员。",
     "options": [
@@ -861,10 +995,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      67
+    ],
+    "duplicateCount": 1,
+    "seq": 53
   },
   {
-    "id": 68,
+    "id": 54,
     "type": "single",
     "question": "信息化()作战平台作为空空和空地作战的主要技术装备和运载工具。",
     "options": [
@@ -875,10 +1014,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      68
+    ],
+    "duplicateCount": 1,
+    "seq": 54
   },
   {
-    "id": 69,
+    "id": 55,
     "type": "single",
     "question": "以下哪个阶段是中国古代军事思想成熟繁荣的时期()。",
     "options": [
@@ -889,10 +1033,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      69
+    ],
+    "duplicateCount": 1,
+    "seq": 55
   },
   {
-    "id": 70,
+    "id": 56,
     "type": "single",
     "question": "（）是机械化武器装备取代火药兵器,建立大工业时代军事体系的机械化军事革命,产生了机械化战争。",
     "options": [
@@ -903,10 +1052,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      70
+    ],
+    "duplicateCount": 1,
+    "seq": 56
   },
   {
-    "id": 71,
+    "id": 57,
     "type": "single",
     "question": "信息化战争是()时代的基本战争形态。",
     "options": [
@@ -917,10 +1071,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      71
+    ],
+    "duplicateCount": 1,
+    "seq": 57
   },
   {
-    "id": 72,
+    "id": 58,
     "type": "single",
     "question": "我国古代国防形成的指导思想是()。",
     "options": [
@@ -931,10 +1090,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      72
+    ],
+    "duplicateCount": 1,
+    "seq": 58
   },
   {
-    "id": 73,
+    "id": 59,
     "type": "single",
     "question": "()系统在作战过程中帮助指挥和参谋人员实施各项作战业务,辅助指挥人员对部队和武器实施指挥控制。",
     "options": [
@@ -945,10 +1109,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      73
+    ],
+    "duplicateCount": 1,
+    "seq": 59
   },
   {
-    "id": 74,
+    "id": 60,
     "type": "single",
     "question": "我国公民的国防义务是主动的，是（ ）放弃的。",
     "options": [
@@ -957,10 +1126,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      74
+    ],
+    "duplicateCount": 1,
+    "seq": 60
   },
   {
-    "id": 75,
+    "id": 61,
     "type": "single",
     "question": "自( )零时起,中国人民武装警察部队由党中央、中央军委集中统一领导,实行中央军委-武警部队-部队的领导指挥体制。",
     "options": [
@@ -971,10 +1145,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      75
+    ],
+    "duplicateCount": 1,
+    "seq": 61
   },
   {
-    "id": 76,
+    "id": 62,
     "type": "single",
     "question": "中华人民共和国男性公民必须按规定进行兵役登记的年龄是()。",
     "options": [
@@ -985,10 +1164,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      76
+    ],
+    "duplicateCount": 1,
+    "seq": 62
   },
   {
-    "id": 77,
+    "id": 63,
     "type": "single",
     "question": "军事理论是武器装备、军事人员、体制编制的“软件”,它决定着这三者的运行()。",
     "options": [
@@ -999,10 +1183,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      77
+    ],
+    "duplicateCount": 1,
+    "seq": 63
   },
   {
-    "id": 78,
+    "id": 64,
     "type": "single",
     "question": "()系统的任务是探测、监视敌方各种目标的活动规律和动态情况,掌握敌对双方目标的分布态势,及时、准确地探测到任何威胁目标,迅速判断出目标的特性、种类等重要参数,并做出威胁度判断。",
     "options": [
@@ -1013,10 +1202,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      78
+    ],
+    "duplicateCount": 1,
+    "seq": 64
   },
   {
-    "id": 79,
+    "id": 65,
     "type": "single",
     "question": "民国政府颁布了我国历史上第一部《兵役法》的时间是()。",
     "options": [
@@ -1027,10 +1221,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      79
+    ],
+    "duplicateCount": 1,
+    "seq": 65
   },
   {
-    "id": 80,
+    "id": 66,
     "type": "single",
     "question": "国民经济动员是战争动员的()和重要内容。",
     "options": [
@@ -1041,19 +1240,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      80
+    ],
+    "duplicateCount": 1,
+    "seq": 66
   },
   {
-    "id": 81,
-    "type": "single",
-    "question": "在1982年英阿马岛战争中,阿根廷空军仅用一枚价值25万美元的“飞鱼”导弹,就击沉英国海军一艘造价近()",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 82,
+    "id": 67,
     "type": "single",
     "question": "按照战争()分为正义战争和非正义战争。",
     "options": [
@@ -1064,10 +1259,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      82
+    ],
+    "duplicateCount": 1,
+    "seq": 67
   },
   {
-    "id": 83,
+    "id": 68,
     "type": "single",
     "question": "中国坚决维护以()宗旨和原则为核心的国际秩序和国际体系。",
     "options": [
@@ -1078,10 +1278,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      83
+    ],
+    "duplicateCount": 1,
+    "seq": 68
   },
   {
-    "id": 84,
+    "id": 69,
     "type": "single",
     "question": "努力建设巩固国防和强大军队,为实现中华民族伟大复兴提供()支撑。",
     "options": [
@@ -1092,10 +1297,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      84
+    ],
+    "duplicateCount": 1,
+    "seq": 69
   },
   {
-    "id": 85,
+    "id": 70,
     "type": "single",
     "question": "2008年全球金融危机催生的()已成为推进国际金融体系改革、加强全球金融监管和开展全球经济治理的主要平台。",
     "options": [
@@ -1106,10 +1316,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      85
+    ],
+    "duplicateCount": 1,
+    "seq": 70
   },
   {
-    "id": 86,
+    "id": 71,
     "type": "single",
     "question": "中国人民志愿军赴朝作战时间是( )。",
     "options": [
@@ -1120,10 +1335,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      86
+    ],
+    "duplicateCount": 1,
+    "seq": 71
   },
   {
-    "id": 87,
+    "id": 72,
     "type": "single",
     "question": "()是指能发射出超高速运动的弹头或弹丸,利用弹头的巨大动能,通过直接碰撞方式摧毁目标。",
     "options": [
@@ -1134,10 +1354,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      87
+    ],
+    "duplicateCount": 1,
+    "seq": 72
   },
   {
-    "id": 88,
+    "id": 73,
     "type": "single",
     "question": "中国人民解放军海军创建于()。",
     "options": [
@@ -1148,10 +1373,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      88
+    ],
+    "duplicateCount": 1,
+    "seq": 73
   },
   {
-    "id": 89,
+    "id": 74,
     "type": "single",
     "question": "毛泽东军事思想的核心内容是()。",
     "options": [
@@ -1162,10 +1392,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      89
+    ],
+    "duplicateCount": 1,
+    "seq": 74
   },
   {
-    "id": 90,
+    "id": 75,
     "type": "single",
     "question": "军事组织体制是联结军事技术、军事人员、军事理论的(),是发挥军队整体效能的“倍增器”。",
     "options": [
@@ -1176,10 +1411,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      90
+    ],
+    "duplicateCount": 1,
+    "seq": 75
   },
   {
-    "id": 91,
+    "id": 76,
     "type": "single",
     "question": "国防出现的时间是（ ）。",
     "options": [
@@ -1190,10 +1430,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      91
+    ],
+    "duplicateCount": 1,
+    "seq": 76
   },
   {
-    "id": 92,
+    "id": 77,
     "type": "single",
     "question": "国防动员对象具有()。",
     "options": [
@@ -1204,19 +1449,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      92
+    ],
+    "duplicateCount": 1,
+    "seq": 77
   },
   {
-    "id": 93,
-    "type": "single",
-    "question": "国防动员行为具有()。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 94,
+    "id": 78,
     "type": "single",
     "question": "毛泽东军事思想的核心是()。",
     "options": [
@@ -1227,10 +1468,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      94
+    ],
+    "duplicateCount": 1,
+    "seq": 78
   },
   {
-    "id": 95,
+    "id": 79,
     "type": "single",
     "question": "中国已经明确提出()的战略目标。",
     "options": [
@@ -1241,10 +1487,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      95
+    ],
+    "duplicateCount": 1,
+    "seq": 79
   },
   {
-    "id": 96,
+    "id": 80,
     "type": "single",
     "question": "1990年8月,()大举入侵科威特从而引发了海湾战争:",
     "options": [
@@ -1255,10 +1506,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      96
+    ],
+    "duplicateCount": 1,
+    "seq": 80
   },
   {
-    "id": 97,
+    "id": 81,
     "type": "single",
     "question": "1894年至1895年发生的甲午战争是()侵略中国。",
     "options": [
@@ -1269,10 +1525,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      97
+    ],
+    "duplicateCount": 1,
+    "seq": 81
   },
   {
-    "id": 98,
+    "id": 82,
     "type": "single",
     "question": "战争是武装力量的直接对抗,因此,武装力量动员是战争动员的()。",
     "options": [
@@ -1283,28 +1544,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      98
+    ],
+    "duplicateCount": 1,
+    "seq": 82
   },
   {
-    "id": 99,
-    "type": "single",
-    "question": "我国坚持的国防政策是()。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 100,
-    "type": "single",
-    "question": "发展先进的军事科学技术,打牢()",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 101,
+    "id": 83,
     "type": "single",
     "question": "“金砖国家”GDP总量占世界的份额约为()。",
     "options": [
@@ -1315,28 +1563,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      101
+    ],
+    "duplicateCount": 1,
+    "seq": 83
   },
   {
-    "id": 102,
-    "type": "single",
-    "question": "()世纪90年代初的海湾战争是信息化战争的雏形。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 103,
-    "type": "single",
-    "question": "国防动员的行为主体通常是()。",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 104,
+    "id": 84,
     "type": "single",
     "question": "美国前国防部长科恩曾说:“以往的哲学是大吃小,今天的哲学是快吃慢。”这句话体现的信息化装备对现代作战的影响是( )。",
     "options": [
@@ -1347,10 +1582,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      104
+    ],
+    "duplicateCount": 1,
+    "seq": 84
   },
   {
-    "id": 105,
+    "id": 85,
     "type": "single",
     "question": "当前,()及其活动,对祖国统一构成了最大障碍。",
     "options": [
@@ -1361,10 +1601,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      105
+    ],
+    "duplicateCount": 1,
+    "seq": 85
   },
   {
-    "id": 106,
+    "id": 86,
     "type": "single",
     "question": "“古田会议”后,( )重新当选为书记。",
     "options": [
@@ -1375,10 +1620,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      106
+    ],
+    "duplicateCount": 1,
+    "seq": 86
   },
   {
-    "id": 107,
+    "id": 87,
     "type": "single",
     "question": "自()零时起,中国人民武装警察部队由党中央、中央军委集中统一领导,实行中央军委-武警部队-部队领导指挥体制。",
     "options": [
@@ -1389,10 +1639,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      107
+    ],
+    "duplicateCount": 1,
+    "seq": 87
   },
   {
-    "id": 108,
+    "id": 88,
     "type": "single",
     "question": "中共党中央在陕北洛川召开政治局扩大会议,通过了(),提出了打到日本帝国主义,实行全国军事总动员和全国人民总动员等全面抗战的决策。",
     "options": [
@@ -1403,10 +1658,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      108
+    ],
+    "duplicateCount": 1,
+    "seq": 88
   },
   {
-    "id": 109,
+    "id": 89,
     "type": "single",
     "question": "按照战争( )，战争可分为正义战争和非正义战争。",
     "options": [
@@ -1417,37 +1677,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      109
+    ],
+    "duplicateCount": 1,
+    "seq": 89
   },
   {
-    "id": 110,
-    "type": "single",
-    "question": "全球核武器储备规模在20世纪()",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 111,
-    "type": "single",
-    "question": "按照国防动员的(),",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 112,
-    "type": "single",
-    "question": "解放战争时期战争动员新的经验不包括()。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 113,
+    "id": 90,
     "type": "single",
     "question": "国防的主体通常为（ ）。",
     "options": [
@@ -1458,10 +1696,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      113
+    ],
+    "duplicateCount": 1,
+    "seq": 90
   },
   {
-    "id": 114,
+    "id": 91,
     "type": "single",
     "question": "我国古代国防形成的国防建设思想是()。",
     "options": [
@@ -1472,10 +1715,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      114
+    ],
+    "duplicateCount": 1,
+    "seq": 91
   },
   {
-    "id": 115,
+    "id": 92,
     "type": "single",
     "question": "日德兰海战是第一次世界大战期间()海军在丹麦日德兰半岛以西海域进行的一次海战。",
     "options": [
@@ -1486,28 +1734,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      115
+    ],
+    "duplicateCount": 1,
+    "seq": 92
   },
   {
-    "id": 116,
-    "type": "single",
-    "question": "按照战争()",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 117,
-    "type": "single",
-    "question": "()是国防巩固的根本。",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 118,
+    "id": 93,
     "type": "single",
     "question": "日本奉行的是()国防。",
     "options": [
@@ -1518,19 +1753,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      118
+    ],
+    "duplicateCount": 1,
+    "seq": 93
   },
   {
-    "id": 119,
-    "type": "single",
-    "question": "下列选项中不属于国防法律层次的是()。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 120,
+    "id": 94,
     "type": "single",
     "question": "()是国防机构设置、领导隶属关系和管理权限划分等方面的制度形式的总称。",
     "options": [
@@ -1541,10 +1772,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      120
+    ],
+    "duplicateCount": 1,
+    "seq": 94
   },
   {
-    "id": 121,
+    "id": 95,
     "type": "single",
     "question": "军民融合要解决原有中国军工资产的()问题,构建中国国家主导、需求牵引、市场运作、军民深度融合的运行体系。",
     "options": [
@@ -1555,10 +1791,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      121
+    ],
+    "duplicateCount": 1,
+    "seq": 95
   },
   {
-    "id": 122,
+    "id": 96,
     "type": "single",
     "question": "国防伴随着阶级和()的形成而产生。",
     "options": [
@@ -1569,10 +1810,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      122
+    ],
+    "duplicateCount": 1,
+    "seq": 96
   },
   {
-    "id": 123,
+    "id": 97,
     "type": "single",
     "question": "健全和完善动员体制,打牢动员的( )基础。",
     "options": [
@@ -1583,19 +1829,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      123
+    ],
+    "duplicateCount": 1,
+    "seq": 97
   },
   {
-    "id": 124,
-    "type": "single",
-    "question": "中共党中央在陕北洛川召开政治局扩大会议,通过了(),",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 125,
+    "id": 98,
     "type": "single",
     "question": "国防的物质基础是()。",
     "options": [
@@ -1606,10 +1848,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      125
+    ],
+    "duplicateCount": 1,
+    "seq": 98
   },
   {
-    "id": 126,
+    "id": 99,
     "type": "single",
     "question": "美国奉行的是()国防。",
     "options": [
@@ -1620,10 +1867,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      126
+    ],
+    "duplicateCount": 1,
+    "seq": 99
   },
   {
-    "id": 127,
+    "id": 100,
     "type": "single",
     "question": "坚持党对军队的绝对领导,建立()的人民军队。",
     "options": [
@@ -1634,10 +1886,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      127
+    ],
+    "duplicateCount": 1,
+    "seq": 100
   },
   {
-    "id": 128,
+    "id": 101,
     "type": "single",
     "question": "孙子提出了军队将帅应当具备五种德行是()。",
     "options": [
@@ -1648,10 +1905,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      128
+    ],
+    "duplicateCount": 1,
+    "seq": 101
   },
   {
-    "id": 129,
+    "id": 102,
     "type": "single",
     "question": "总体国家安全观,以()为根本。",
     "options": [
@@ -1662,10 +1924,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      129
+    ],
+    "duplicateCount": 1,
+    "seq": 102
   },
   {
-    "id": 130,
+    "id": 103,
     "type": "single",
     "question": "新兴领域的国家安全不涉及()方面。",
     "options": [
@@ -1676,10 +1943,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      130
+    ],
+    "duplicateCount": 1,
+    "seq": 103
   },
   {
-    "id": 131,
+    "id": 104,
     "type": "single",
     "question": "()属于中立型国防的国家。",
     "options": [
@@ -1690,10 +1962,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      131
+    ],
+    "duplicateCount": 1,
+    "seq": 104
   },
   {
-    "id": 132,
+    "id": 105,
     "type": "single",
     "question": "毛泽东说:战争是从有私有财产和有()以来就开始了的。",
     "options": [
@@ -1704,10 +1981,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      132
+    ],
+    "duplicateCount": 1,
+    "seq": 105
   },
   {
-    "id": 133,
+    "id": 106,
     "type": "single",
     "question": "我国古代最早产生国防的朝代是()。",
     "options": [
@@ -1718,10 +2000,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      133
+    ],
+    "duplicateCount": 1,
+    "seq": 106
   },
   {
-    "id": 134,
+    "id": 107,
     "type": "single",
     "question": "我们的教学活动（ ）国防的范畴。",
     "options": [
@@ -1730,19 +2017,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      134
+    ],
+    "duplicateCount": 1,
+    "seq": 107
   },
   {
-    "id": 135,
-    "type": "single",
-    "question": "国防是()的产物。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 136,
+    "id": 108,
     "type": "single",
     "question": "军事思想是关于战争和()问题的理性认识。",
     "options": [
@@ -1753,10 +2036,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      136
+    ],
+    "duplicateCount": 1,
+    "seq": 108
   },
   {
-    "id": 137,
+    "id": 109,
     "type": "single",
     "question": "中国人民解放军火箭军发展战略要求( )。",
     "options": [
@@ -1767,10 +2055,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      137
+    ],
+    "duplicateCount": 1,
+    "seq": 109
   },
   {
-    "id": 138,
+    "id": 110,
     "type": "multiple",
     "question": "我国古代著名的国防工程有( )。",
     "options": [
@@ -1781,10 +2074,15 @@
     ],
     "answer": "ABD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      138
+    ],
+    "duplicateCount": 1,
+    "seq": 110
   },
   {
-    "id": 139,
+    "id": 111,
     "type": "multiple",
     "question": "我国公民履行兵役义务的形式主要有( )。",
     "options": [
@@ -1795,10 +2093,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      139
+    ],
+    "duplicateCount": 1,
+    "seq": 111
   },
   {
-    "id": 140,
+    "id": 112,
     "type": "multiple",
     "question": "中国民兵的任务包括( )。",
     "options": [
@@ -1809,10 +2112,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      140
+    ],
+    "duplicateCount": 1,
+    "seq": 112
   },
   {
-    "id": 141,
+    "id": 113,
     "type": "multiple",
     "question": "核武器的杀伤、破坏方式有( )。",
     "options": [
@@ -1824,10 +2132,15 @@
     ],
     "answer": "ABCDE",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      141
+    ],
+    "duplicateCount": 1,
+    "seq": 113
   },
   {
-    "id": 142,
+    "id": 114,
     "type": "multiple",
     "question": "关于军事思想,下列说法正确的是( )。",
     "options": [
@@ -1838,10 +2151,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      142
+    ],
+    "duplicateCount": 1,
+    "seq": 114
   },
   {
-    "id": 143,
+    "id": 115,
     "type": "multiple",
     "question": "军事思想包含丰富内容,具有自身鲜明的特征()。",
     "options": [
@@ -1852,19 +2170,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      143
+    ],
+    "duplicateCount": 1,
+    "seq": 115
   },
   {
-    "id": 144,
-    "type": "multiple",
-    "question": "1985年,邓小平对国际形势作出了新的判断,认为当今时代的主题是( )。",
-    "options": [],
-    "answer": "CD",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 145,
+    "id": 116,
     "type": "multiple",
     "question": "()为《孙子兵法》的产生提供了重要的历史条件。",
     "options": [
@@ -1875,10 +2189,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      145
+    ],
+    "duplicateCount": 1,
+    "seq": 116
   },
   {
-    "id": 146,
+    "id": 117,
     "type": "multiple",
     "question": "关于“以人民安全为宗旨”,下列说法正确的是( )。",
     "options": [
@@ -1889,10 +2208,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      146
+    ],
+    "duplicateCount": 1,
+    "seq": 117
   },
   {
-    "id": 147,
+    "id": 118,
     "type": "multiple",
     "question": "战争的基本特点:()。",
     "options": [
@@ -1903,10 +2227,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      147
+    ],
+    "duplicateCount": 1,
+    "seq": 118
   },
   {
-    "id": 148,
+    "id": 119,
     "type": "multiple",
     "question": "按照马克思主义战争学说,下列说法正确的是( )。。",
     "options": [
@@ -1917,10 +2246,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      148
+    ],
+    "duplicateCount": 1,
+    "seq": 119
   },
   {
-    "id": 149,
+    "id": 120,
     "type": "multiple",
     "question": "精确制导武器的制导系统通常由()两部分组成。",
     "options": [
@@ -1931,10 +2265,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      149
+    ],
+    "duplicateCount": 1,
+    "seq": 120
   },
   {
-    "id": 150,
+    "id": 121,
     "type": "multiple",
     "question": "综合电子信息系统的分系统--情报侦察系统的发展趋势是( )。",
     "options": [
@@ -1945,10 +2284,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      150
+    ],
+    "duplicateCount": 1,
+    "seq": 121
   },
   {
-    "id": 151,
+    "id": 122,
     "type": "multiple",
     "question": "综合电子信息系统的分系统--指挥控制系统的发展趋势()。",
     "options": [
@@ -1959,10 +2303,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      151
+    ],
+    "duplicateCount": 1,
+    "seq": 122
   },
   {
-    "id": 152,
+    "id": 123,
     "type": "multiple",
     "question": "信息战的两大根本特点是( )。",
     "options": [
@@ -1973,10 +2322,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      152
+    ],
+    "duplicateCount": 1,
+    "seq": 123
   },
   {
-    "id": 153,
+    "id": 124,
     "type": "multiple",
     "question": "国防的类型主要包括()。",
     "options": [
@@ -1987,10 +2341,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      153
+    ],
+    "duplicateCount": 1,
+    "seq": 124
   },
   {
-    "id": 154,
+    "id": 125,
     "type": "multiple",
     "question": "当今人类社会生存和发展的三大基础是( )。",
     "options": [
@@ -2001,10 +2360,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      154
+    ],
+    "duplicateCount": 1,
+    "seq": 125
   },
   {
-    "id": 155,
+    "id": 126,
     "type": "multiple",
     "question": "综合电子信息系统的发展趋势——指挥控制系统的发展趋势()。",
     "options": [
@@ -2015,10 +2379,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      155
+    ],
+    "duplicateCount": 1,
+    "seq": 126
   },
   {
-    "id": 156,
+    "id": 127,
     "type": "multiple",
     "question": "下列安全威胁属于非传统安全威胁范畴的是( )。",
     "options": [
@@ -2029,10 +2398,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      156
+    ],
+    "duplicateCount": 1,
+    "seq": 127
   },
   {
-    "id": 157,
+    "id": 128,
     "type": "multiple",
     "question": "国防法规的特殊属性包括( )。",
     "options": [
@@ -2043,10 +2417,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      157
+    ],
+    "duplicateCount": 1,
+    "seq": 128
   },
   {
-    "id": 158,
+    "id": 129,
     "type": "multiple",
     "question": "军事思想包含丰富内容,具有自身鲜明的特征,包括()。",
     "options": [
@@ -2057,10 +2436,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      158
+    ],
+    "duplicateCount": 1,
+    "seq": 129
   },
   {
-    "id": 159,
+    "id": 130,
     "type": "multiple",
     "question": "生物武器的特点有( )。",
     "options": [
@@ -2072,10 +2456,15 @@
     ],
     "answer": "ABCDE",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      159
+    ],
+    "duplicateCount": 1,
+    "seq": 130
   },
   {
-    "id": 160,
+    "id": 131,
     "type": "multiple",
     "question": "非传统安全威胁又称为全球问题、低政治问题,它的两个重要特点是( )。",
     "options": [
@@ -2086,19 +2475,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      160
+    ],
+    "duplicateCount": 1,
+    "seq": 131
   },
   {
-    "id": 161,
-    "type": "multiple",
-    "question": "关于一带一路,下列说法正确的是()。 “一带一路”建设是为破解人类发展难题提供的中国智慧和中国方案 “一带一路”建设是我国扩大对外开放的重大举措和经济外交的顶层设计 “一带一路”建设是探索全球经济治理新模式、构建人类命运共同体的新平台。",
-    "options": [],
-    "answer": "ABCD",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 162,
+    "id": 132,
     "type": "multiple",
     "question": "现代国防观念是一种()和新技术的新型观念。",
     "options": [
@@ -2109,10 +2494,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      162
+    ],
+    "duplicateCount": 1,
+    "seq": 132
   },
   {
-    "id": 163,
+    "id": 133,
     "type": "multiple",
     "question": "信息化装备的特点有()。",
     "options": [
@@ -2124,10 +2514,15 @@
     ],
     "answer": "ABCDE",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      163
+    ],
+    "duplicateCount": 1,
+    "seq": 133
   },
   {
-    "id": 164,
+    "id": 134,
     "type": "multiple",
     "question": "下列选项中的()属于维护我国信息安全的重要举措。",
     "options": [
@@ -2138,10 +2533,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      164
+    ],
+    "duplicateCount": 1,
+    "seq": 134
   },
   {
-    "id": 165,
+    "id": 135,
     "type": "multiple",
     "question": "新军事革命有以下几个显著特点:()。",
     "options": [
@@ -2152,10 +2552,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      165
+    ],
+    "duplicateCount": 1,
+    "seq": 135
   },
   {
-    "id": 166,
+    "id": 136,
     "type": "multiple",
     "question": "微波武器杀伤破坏目标是靠高功率微波在目标上产生()。",
     "options": [
@@ -2166,10 +2571,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      166
+    ],
+    "duplicateCount": 1,
+    "seq": 136
   },
   {
-    "id": 167,
+    "id": 137,
     "type": "multiple",
     "question": "关于经济安全,下列说法正确的是( )。",
     "options": [
@@ -2180,10 +2590,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      167
+    ],
+    "duplicateCount": 1,
+    "seq": 137
   },
   {
-    "id": 168,
+    "id": 138,
     "type": "multiple",
     "question": "综合电子信息系统的分系统--预警探测系统的发展趋势( )。",
     "options": [
@@ -2194,10 +2609,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      168
+    ],
+    "duplicateCount": 1,
+    "seq": 138
   },
   {
-    "id": 169,
+    "id": 139,
     "type": "multiple",
     "question": "中国古代军事思想除了具有阶级性、时代性、实践性等特征外,还具有自己民族的特征,即( )。",
     "options": [
@@ -2208,10 +2628,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      169
+    ],
+    "duplicateCount": 1,
+    "seq": 139
   },
   {
-    "id": 170,
+    "id": 140,
     "type": "multiple",
     "question": "当前的国际战略形势是( )。",
     "options": [
@@ -2222,10 +2647,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      170
+    ],
+    "duplicateCount": 1,
+    "seq": 140
   },
   {
-    "id": 171,
+    "id": 141,
     "type": "multiple",
     "question": "《孙子兵法》中独特的战争观包括( )。",
     "options": [
@@ -2236,10 +2666,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      171
+    ],
+    "duplicateCount": 1,
+    "seq": 141
   },
   {
-    "id": 172,
+    "id": 142,
     "type": "multiple",
     "question": "一般从理论上,可将国家利益划分为( )三个层次。",
     "options": [
@@ -2250,10 +2685,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      172
+    ],
+    "duplicateCount": 1,
+    "seq": 142
   },
   {
-    "id": 173,
+    "id": 143,
     "type": "multiple",
     "question": "机械化武器装备是在军事领域广泛应用( )建成的,具备快速机动力、高度防护力、超强打击力的武器系统。",
     "options": [
@@ -2264,10 +2704,16 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      173,
+      688
+    ],
+    "duplicateCount": 2,
+    "seq": 143
   },
   {
-    "id": 174,
+    "id": 144,
     "type": "multiple",
     "question": "中国古代军事思想的主要内容包括( )等几个方面。",
     "options": [
@@ -2278,10 +2724,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      174
+    ],
+    "duplicateCount": 1,
+    "seq": 144
   },
   {
-    "id": 175,
+    "id": 145,
     "type": "multiple",
     "question": "毛泽东人民战争战略战术思想的主要内容包括( )。",
     "options": [
@@ -2292,10 +2743,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      175
+    ],
+    "duplicateCount": 1,
+    "seq": 145
   },
   {
-    "id": 176,
+    "id": 146,
     "type": "multiple",
     "question": "中国人民解放军现役部队有( )等军兵种。",
     "options": [
@@ -2306,10 +2762,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      176
+    ],
+    "duplicateCount": 1,
+    "seq": 146
   },
   {
-    "id": 177,
+    "id": 147,
     "type": "multiple",
     "question": "自人类产生战争以来,战争经历了( )等形态。",
     "options": [
@@ -2320,10 +2781,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      177
+    ],
+    "duplicateCount": 1,
+    "seq": 147
   },
   {
-    "id": 178,
+    "id": 148,
     "type": "multiple",
     "question": "强大的现代化国防力量是中国( )。",
     "options": [
@@ -2334,10 +2800,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      178
+    ],
+    "duplicateCount": 1,
+    "seq": 148
   },
   {
-    "id": 179,
+    "id": 149,
     "type": "multiple",
     "question": "外国军事思想的主要特点包括( )。",
     "options": [
@@ -2348,10 +2819,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      179
+    ],
+    "duplicateCount": 1,
+    "seq": 149
   },
   {
-    "id": 180,
+    "id": 150,
     "type": "multiple",
     "question": "目前,世界各国的国防类型大致有( )。",
     "options": [
@@ -2362,10 +2838,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      180
+    ],
+    "duplicateCount": 1,
+    "seq": 150
   },
   {
-    "id": 181,
+    "id": 151,
     "type": "multiple",
     "question": "国防的要素,指构成国防必不可少的因素。由()构成。",
     "options": [
@@ -2376,10 +2857,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      181
+    ],
+    "duplicateCount": 1,
+    "seq": 151
   },
   {
-    "id": 182,
+    "id": 152,
     "type": "multiple",
     "question": "人民战争思想是毛泽东军事思想的核心内容,其基本原理包括( )。",
     "options": [
@@ -2390,10 +2876,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      182
+    ],
+    "duplicateCount": 1,
+    "seq": 152
   },
   {
-    "id": 183,
+    "id": 153,
     "type": "multiple",
     "question": "根据我国国防法的规定，国防的对象包括（ ）。",
     "options": [
@@ -2404,10 +2895,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      183
+    ],
+    "duplicateCount": 1,
+    "seq": 153
   },
   {
-    "id": 184,
+    "id": 154,
     "type": "multiple",
     "question": "大学生参加军事训练,学习国防知识,其重大意义在于( )。",
     "options": [
@@ -2418,10 +2914,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      184
+    ],
+    "duplicateCount": 1,
+    "seq": 154
   },
   {
-    "id": 185,
+    "id": 155,
     "type": "multiple",
     "question": "综合电子信息系统的发展趋势——情报侦察系统的发展趋势()。",
     "options": [
@@ -2432,10 +2933,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      185
+    ],
+    "duplicateCount": 1,
+    "seq": 155
   },
   {
-    "id": 186,
+    "id": 156,
     "type": "multiple",
     "question": "影响核武器杀伤、破坏作用的因素主要有( )。",
     "options": [
@@ -2446,10 +2952,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      186
+    ],
+    "duplicateCount": 1,
+    "seq": 156
   },
   {
-    "id": 187,
+    "id": 157,
     "type": "multiple",
     "question": "中国民兵分为( )",
     "options": [
@@ -2460,10 +2971,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      187
+    ],
+    "duplicateCount": 1,
+    "seq": 157
   },
   {
-    "id": 188,
+    "id": 158,
     "type": "multiple",
     "question": "目前,国际战略形势的发展态势是( )。",
     "options": [
@@ -2474,10 +2990,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      188
+    ],
+    "duplicateCount": 1,
+    "seq": 158
   },
   {
-    "id": 189,
+    "id": 159,
     "type": "multiple",
     "question": "克劳塞维茨认为,从军事上打垮敌人,主要从三个方面着手,即( )。",
     "options": [
@@ -2488,10 +3009,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      189
+    ],
+    "duplicateCount": 1,
+    "seq": 159
   },
   {
-    "id": 190,
+    "id": 160,
     "type": "multiple",
     "question": "我国公民的国防义务包括( )。",
     "options": [
@@ -2502,10 +3028,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      190
+    ],
+    "duplicateCount": 1,
+    "seq": 160
   },
   {
-    "id": 191,
+    "id": 161,
     "type": "multiple",
     "question": "机械化战争的主要特点包括( )。",
     "options": [
@@ -2516,10 +3047,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      191
+    ],
+    "duplicateCount": 1,
+    "seq": 161
   },
   {
-    "id": 192,
+    "id": 162,
     "type": "multiple",
     "question": "精确制导武器的制导方式主要有()。",
     "options": [
@@ -2530,10 +3066,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      192
+    ],
+    "duplicateCount": 1,
+    "seq": 162
   },
   {
-    "id": 193,
+    "id": 163,
     "type": "multiple",
     "question": "中国国家安全面临的地缘环境是世界各大国中最复杂的,表现为( )。",
     "options": [
@@ -2544,10 +3085,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      193
+    ],
+    "duplicateCount": 1,
+    "seq": 163
   },
   {
-    "id": 194,
+    "id": 164,
     "type": "multiple",
     "question": "关于毛泽东军事思想的形成和发展,下列说法正确的是( )。",
     "options": [
@@ -2558,10 +3104,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      194
+    ],
+    "duplicateCount": 1,
+    "seq": 164
   },
   {
-    "id": 195,
+    "id": 165,
     "type": "multiple",
     "question": "信息化装备的发展趋势主要有( )。",
     "options": [
@@ -2573,10 +3124,15 @@
     ],
     "answer": "ABCDE",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      195
+    ],
+    "duplicateCount": 1,
+    "seq": 165
   },
   {
-    "id": 196,
+    "id": 166,
     "type": "multiple",
     "question": "关于军事思想的地位和作用,下列说法正确的是( )。",
     "options": [
@@ -2587,10 +3143,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      196
+    ],
+    "duplicateCount": 1,
+    "seq": 166
   },
   {
-    "id": 197,
+    "id": 167,
     "type": "multiple",
     "question": "关于军事安全,下列说法正确的是( )。",
     "options": [
@@ -2601,10 +3162,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      197
+    ],
+    "duplicateCount": 1,
+    "seq": 167
   },
   {
-    "id": 198,
+    "id": 168,
     "type": "multiple",
     "question": "2015年,中国人民解放军新成立的军兵种是( )。",
     "options": [
@@ -2615,10 +3181,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      198
+    ],
+    "duplicateCount": 1,
+    "seq": 168
   },
   {
-    "id": 199,
+    "id": 169,
     "type": "multiple",
     "question": "与传统作战平台相比,信息化作战平台的优势包括( )。",
     "options": [
@@ -2629,10 +3200,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      199
+    ],
+    "duplicateCount": 1,
+    "seq": 169
   },
   {
-    "id": 200,
+    "id": 170,
     "type": "multiple",
     "question": "中国古代军事思想蕴含的战争观主要有:()",
     "options": [
@@ -2643,10 +3219,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      200
+    ],
+    "duplicateCount": 1,
+    "seq": 170
   },
   {
-    "id": 201,
+    "id": 171,
     "type": "multiple",
     "question": "下列关于国防的说法,正确的是( )。",
     "options": [
@@ -2657,10 +3238,37 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      201
+    ],
+    "duplicateCount": 1,
+    "seq": 171,
+    "variants": [
+      {
+        "type": "multiple",
+        "answer": "ABC",
+        "options": [
+          "有国就有防",
+          "国无防不立",
+          "民无兵不安",
+          "国家可以没有国防"
+        ]
+      },
+      {
+        "type": "multiple",
+        "answer": "ABCD",
+        "options": [
+          "国防的主体是国家",
+          "国防的对象是国家要防备的外敌侵略和武装颠覆",
+          "国防的目的是捍卫国家主权、统一、领土完整和安全",
+          "国防的手段是军事活动及与军事有关的活动"
+        ]
+      }
+    ]
   },
   {
-    "id": 202,
+    "id": 172,
     "type": "multiple",
     "question": "政治安全是国家安全的价值核心,下列说法正确的是( )。",
     "options": [
@@ -2671,10 +3279,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      202
+    ],
+    "duplicateCount": 1,
+    "seq": 172
   },
   {
-    "id": 203,
+    "id": 173,
     "type": "multiple",
     "question": "军事思想发展的基本规律是( )。",
     "options": [
@@ -2685,10 +3298,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      203
+    ],
+    "duplicateCount": 1,
+    "seq": 173
   },
   {
-    "id": 204,
+    "id": 174,
     "type": "multiple",
     "question": "弹道导弹通常为多级,主要由()和弹头四部分组成。",
     "options": [
@@ -2699,10 +3317,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      204
+    ],
+    "duplicateCount": 1,
+    "seq": 174
   },
   {
-    "id": 205,
+    "id": 175,
     "type": "fill",
     "question": "按照国防动员的(),可分为总动员和局部动员。",
     "options": [],
@@ -2710,10 +3333,16 @@
     "analysis": "",
     "slots": [
       "规模"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      205
+    ],
+    "duplicateCount": 1,
+    "seq": 175
   },
   {
-    "id": 206,
+    "id": 176,
     "type": "fill",
     "question": "()昌明是国防巩固的根本。",
     "options": [],
@@ -2721,10 +3350,16 @@
     "analysis": "",
     "slots": [
       "政治"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      206
+    ],
+    "duplicateCount": 1,
+    "seq": 176
   },
   {
-    "id": 207,
+    "id": 177,
     "type": "fill",
     "question": "战争()能否转化为战争实力是现代国防强弱的重要标志。",
     "options": [],
@@ -2732,10 +3367,16 @@
     "analysis": "",
     "slots": [
       "潜力"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      207
+    ],
+    "duplicateCount": 1,
+    "seq": 177
   },
   {
-    "id": 208,
+    "id": 178,
     "type": "fill",
     "question": "()强盛是国防强大的基础。",
     "options": [],
@@ -2743,10 +3384,16 @@
     "analysis": "",
     "slots": [
       "经济"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      208
+    ],
+    "duplicateCount": 1,
+    "seq": 178
   },
   {
-    "id": 209,
+    "id": 179,
     "type": "fill",
     "question": "()趋势带动国际和地区格局迅速变化。",
     "options": [],
@@ -2754,10 +3401,16 @@
     "analysis": "",
     "slots": [
       "多极化"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      209
+    ],
+    "duplicateCount": 1,
+    "seq": 179
   },
   {
-    "id": 210,
+    "id": 180,
     "type": "fill",
     "question": "战争的本质是()的继续。",
     "options": [],
@@ -2765,10 +3418,16 @@
     "analysis": "",
     "slots": [
       "政治"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      210
+    ],
+    "duplicateCount": 1,
+    "seq": 180
   },
   {
-    "id": 211,
+    "id": 181,
     "type": "fill",
     "question": "军民()发展作为一项国家战略,关乎国家安全和发展全局,既是兴国之举,又是强军之策。",
     "options": [],
@@ -2776,10 +3435,16 @@
     "analysis": "",
     "slots": [
       "融合"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      211
+    ],
+    "duplicateCount": 1,
+    "seq": 181
   },
   {
-    "id": 212,
+    "id": 182,
     "type": "judge",
     "question": "国防法规是随着国家和战争的出现而产生的。()",
     "options": [
@@ -2788,10 +3453,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      212,
+      614
+    ],
+    "duplicateCount": 2,
+    "seq": 182
   },
   {
-    "id": 213,
+    "id": 183,
     "type": "judge",
     "question": "一般而言,信息化装备大致可分为信息化作战平台、武器负载(信息化打击武器)和军事信息系统三大部分。()",
     "options": [
@@ -2800,10 +3471,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      213,
+      552
+    ],
+    "duplicateCount": 2,
+    "seq": 183
   },
   {
-    "id": 214,
+    "id": 184,
     "type": "judge",
     "question": "按照国防动员的规模,可分为总动员、局部动员和定向动员。()",
     "options": [
@@ -2812,10 +3489,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      214,
+      484
+    ],
+    "duplicateCount": 2,
+    "seq": 184
   },
   {
-    "id": 215,
+    "id": 185,
     "type": "judge",
     "question": "中国始终奉行在任何时候、任何情况下都不首先使用核武器的政策,有条件地承诺不对无核武器国家和无核武器区使用或威胁使用核武器,主张全面禁止和彻底销毁核武器。()",
     "options": [
@@ -2824,10 +3507,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      215,
+      544
+    ],
+    "duplicateCount": 2,
+    "seq": 185
   },
   {
-    "id": 216,
+    "id": 186,
     "type": "judge",
     "question": "海湾战争中,2003年4月5日上午,美军第3机步师第2旅一个坦克营的20辆M1坦克和10辆M2步兵战车,沿巴格达南部高速公路突入城内,执行侦察任务。由于具有较强的态势感知能力,侦察部队顺利地穿越市中心,并击溃了遭遇的伊军。()",
     "options": [
@@ -2836,10 +3525,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      216
+    ],
+    "duplicateCount": 1,
+    "seq": 186
   },
   {
-    "id": 217,
+    "id": 187,
     "type": "judge",
     "question": "动员是联接军队与地方、军事与经济、平时与战时的桥梁和纽带。()",
     "options": [
@@ -2848,10 +3542,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      217
+    ],
+    "duplicateCount": 1,
+    "seq": 187
   },
   {
-    "id": 218,
+    "id": 188,
     "type": "judge",
     "question": "坦克火控系统是控制坦克武器(主要是火炮)瞄准和发射的系统,用以缩短射击反应时间,提高首发命中率。()",
     "options": [
@@ -2860,10 +3559,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      218,
+      565
+    ],
+    "duplicateCount": 2,
+    "seq": 188
   },
   {
-    "id": 219,
+    "id": 189,
     "type": "judge",
     "question": "精确制导武器将向隐身化、智能化、高超音速化趋势发展。()",
     "options": [
@@ -2872,10 +3577,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      219
+    ],
+    "duplicateCount": 1,
+    "seq": 189
   },
   {
-    "id": 220,
+    "id": 190,
     "type": "judge",
     "question": "国家类型按社会形态,可分为奴隶制、封建制、资本主义和社会主义国家。( )",
     "options": [
@@ -2884,10 +3594,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      220,
+      623
+    ],
+    "duplicateCount": 2,
+    "seq": 190
   },
   {
-    "id": 221,
+    "id": 191,
     "type": "judge",
     "question": "机械化战争是工业时代战争的基本形态。()",
     "options": [
@@ -2896,10 +3612,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      221,
+      476
+    ],
+    "duplicateCount": 2,
+    "seq": 191
   },
   {
-    "id": 222,
+    "id": 192,
     "type": "judge",
     "question": "国防动员是确定战争战略目标的主要依据。()",
     "options": [
@@ -2908,10 +3630,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      222,
+      464
+    ],
+    "duplicateCount": 2,
+    "seq": 192
   },
   {
-    "id": 223,
+    "id": 193,
     "type": "judge",
     "question": "国防为国家和民族提供安全保障。()",
     "options": [
@@ -2920,10 +3648,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      223,
+      566
+    ],
+    "duplicateCount": 2,
+    "seq": 193
   },
   {
-    "id": 224,
+    "id": 194,
     "type": "judge",
     "question": "军事手段是解决国家之间矛盾冲突的唯一手段。()",
     "options": [
@@ -2932,10 +3666,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      224,
+      589
+    ],
+    "duplicateCount": 2,
+    "seq": 194
   },
   {
-    "id": 225,
+    "id": 195,
     "type": "judge",
     "question": "信息支援部队负责提供情报侦察、电子对抗、通信保障等信息 支援任务。",
     "options": [
@@ -2944,10 +3684,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      225
+    ],
+    "duplicateCount": 1,
+    "seq": 195
   },
   {
-    "id": 226,
+    "id": 196,
     "type": "judge",
     "question": "国防动员是影响战争进程和结局的关键环节。()",
     "options": [
@@ -2956,10 +3701,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      226,
+      568
+    ],
+    "duplicateCount": 2,
+    "seq": 196
   },
   {
-    "id": 227,
+    "id": 197,
     "type": "judge",
     "question": "精确打击直接指向敌人的战争重心,迅速而有致命性,必然使得作战时间短促,战争持续时间大为缩短。()",
     "options": [
@@ -2968,10 +3719,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      227,
+      598
+    ],
+    "duplicateCount": 2,
+    "seq": 197
   },
   {
-    "id": 228,
+    "id": 198,
     "type": "judge",
     "question": "生物武器技术迅猛发展,不可能成为世界新军事革命的制高点之一。()",
     "options": [
@@ -2980,10 +3737,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      228,
+      518
+    ],
+    "duplicateCount": 2,
+    "seq": 198
   },
   {
-    "id": 229,
+    "id": 199,
     "type": "judge",
     "question": "在现代作战中,及时准确地发现目标,是精确打击目标的基础和前提。()",
     "options": [
@@ -2992,10 +3755,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      229,
+      631
+    ],
+    "duplicateCount": 2,
+    "seq": 199
   },
   {
-    "id": 230,
+    "id": 200,
     "type": "judge",
     "question": "我国国防科技和武器装备取得跨越式发展。()",
     "options": [
@@ -3004,10 +3773,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      230,
+      479
+    ],
+    "duplicateCount": 2,
+    "seq": 200
   },
   {
-    "id": 231,
+    "id": 201,
     "type": "judge",
     "question": "空中作战平台的发展趋势之一:更加注重多用途作战能力。()",
     "options": [
@@ -3016,10 +3791,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      231,
+      594
+    ],
+    "duplicateCount": 2,
+    "seq": 201
   },
   {
-    "id": 232,
+    "id": 202,
     "type": "judge",
     "question": "遵义会议从政治上组织上保证了中国共产党对军队的绝对领导。()",
     "options": [
@@ -3028,10 +3809,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      232,
+      542
+    ],
+    "duplicateCount": 2,
+    "seq": 202
   },
   {
-    "id": 233,
+    "id": 203,
     "type": "judge",
     "question": "随着国家信息化建设取得长足发展,我军信息化建设迈上新台阶。()",
     "options": [
@@ -3040,10 +3827,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      233,
+      498
+    ],
+    "duplicateCount": 2,
+    "seq": 203
   },
   {
-    "id": 234,
+    "id": 204,
     "type": "judge",
     "question": "中国主张推动国际政治经济秩序向更加公正合理的方向发展。()",
     "options": [
@@ -3052,10 +3845,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      234,
+      557
+    ],
+    "duplicateCount": 2,
+    "seq": 204
   },
   {
-    "id": 235,
+    "id": 205,
     "type": "judge",
     "question": "第一次世界大战中没有使用过化学武器。()",
     "options": [
@@ -3064,10 +3863,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      235,
+      605
+    ],
+    "duplicateCount": 2,
+    "seq": 205
   },
   {
-    "id": 236,
+    "id": 206,
     "type": "judge",
     "question": "高新技术群指的是20世纪下半叶陆续涌现的一批高新技术群,主要包括信息技术群、航天技术群、新能源技术群、新材料技术群、生物技术群、海洋开发应用技术群等。()",
     "options": [
@@ -3076,10 +3881,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      236,
+      525
+    ],
+    "duplicateCount": 2,
+    "seq": 206
   },
   {
-    "id": 237,
+    "id": 207,
     "type": "judge",
     "question": "依照法律服兵役和参加民兵组织是中华人民共和国公民的光荣义务。()",
     "options": [
@@ -3088,10 +3899,33 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      237
+    ],
+    "duplicateCount": 1,
+    "seq": 207,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 238,
+    "id": 208,
     "type": "judge",
     "question": "军事需求推动机械化战争发展。()",
     "options": [
@@ -3100,10 +3934,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      238,
+      489
+    ],
+    "duplicateCount": 2,
+    "seq": 208
   },
   {
-    "id": 239,
+    "id": 209,
     "type": "judge",
     "question": "中国人民解放军的联合作战指挥体制建设成果显著。()",
     "options": [
@@ -3112,10 +3952,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      239,
+      601
+    ],
+    "duplicateCount": 2,
+    "seq": 209
   },
   {
-    "id": 240,
+    "id": 210,
     "type": "judge",
     "question": "1937-1945年,日本帝国主义在侵华战争中使用了毒剂。()",
     "options": [
@@ -3124,10 +3970,33 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      240
+    ],
+    "duplicateCount": 1,
+    "seq": 210,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 241,
+    "id": 211,
     "type": "judge",
     "question": "俄罗斯属于中立型国防的国家。()",
     "options": [
@@ -3136,10 +4005,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      241,
+      567
+    ],
+    "duplicateCount": 2,
+    "seq": 211
   },
   {
-    "id": 242,
+    "id": 212,
     "type": "judge",
     "question": "中华人民共和国公民享有建议权利、制止、检举危害国防行为权利和获得损失补偿权利。()",
     "options": [
@@ -3148,10 +4023,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      242,
+      645
+    ],
+    "duplicateCount": 2,
+    "seq": 212
   },
   {
-    "id": 243,
+    "id": 213,
     "type": "judge",
     "question": "战争历史唯物论者认为:战争既非从来就有,也非永恒的,战争是社会生产力和生产关系发展到一定阶段的产物。()",
     "options": [
@@ -3160,10 +4041,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      243,
+      571
+    ],
+    "duplicateCount": 2,
+    "seq": 213
   },
   {
-    "id": 244,
+    "id": 214,
     "type": "judge",
     "question": "在我国，加强国防建设，进行国防斗争，是军事机关和武装力量的责任，与其他组织和个人无关。",
     "options": [
@@ -3172,10 +4059,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      244
+    ],
+    "duplicateCount": 1,
+    "seq": 214
   },
   {
-    "id": 245,
+    "id": 215,
     "type": "judge",
     "question": "国民经济动员,是国家将经济部门、经济活动和相应的体制从平时状态转入战时状态所进行的活动。()",
     "options": [
@@ -3184,10 +4076,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      245
+    ],
+    "duplicateCount": 1,
+    "seq": 215
   },
   {
-    "id": 246,
+    "id": 216,
     "type": "judge",
     "question": "海上作战平台的发展趋势之一:研制新型导弹发射装置,提高水面舰艇的作战能力。()",
     "options": [
@@ -3196,10 +4093,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      246,
+      547
+    ],
+    "duplicateCount": 2,
+    "seq": 216
   },
   {
-    "id": 247,
+    "id": 217,
     "type": "judge",
     "question": "中国古代战略思想指出,要实现先胜,就要做到“知”与“积形”。()",
     "options": [
@@ -3208,10 +4111,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      247
+    ],
+    "duplicateCount": 1,
+    "seq": 217
   },
   {
-    "id": 248,
+    "id": 218,
     "type": "judge",
     "question": "人民军队建设要坚持以机械化为基础,以信息化为主导,推进信息化机械化复合发展。()",
     "options": [
@@ -3220,10 +4128,33 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      248
+    ],
+    "duplicateCount": 1,
+    "seq": 218,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 249,
+    "id": 219,
     "type": "judge",
     "question": "2004年,我军正式对新时期军事战略方针进行充实和完善,把军事斗争准备的基点从准备打赢一场现代技术特别是高技术条件下的局部战争,充实和完善为准备打赢信息化条件下的局部战争上。()",
     "options": [
@@ -3232,10 +4163,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      249,
+      640
+    ],
+    "duplicateCount": 2,
+    "seq": 219
   },
   {
-    "id": 250,
+    "id": 220,
     "type": "judge",
     "question": "苏-57战斗机是美国空军单座双发隐形多功能重型战斗机,是美国第一种服役的五代战斗机。()",
     "options": [
@@ -3244,10 +4181,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      250,
+      616
+    ],
+    "duplicateCount": 2,
+    "seq": 220
   },
   {
-    "id": 251,
+    "id": 221,
     "type": "judge",
     "question": "国防动员并不是慑止和遏制战争的战略威慑力量。()",
     "options": [
@@ -3256,10 +4199,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      251
+    ],
+    "duplicateCount": 1,
+    "seq": 221
   },
   {
-    "id": 252,
+    "id": 222,
     "type": "judge",
     "question": "军事通信系统可以有效地支持作战要素的全部移动,支持作战部队的整体前进和后撤。()",
     "options": [
@@ -3268,10 +4216,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      252
+    ],
+    "duplicateCount": 1,
+    "seq": 222
   },
   {
-    "id": 253,
+    "id": 223,
     "type": "judge",
     "question": "海湾战争中,多国部队投入了各种先进的作战飞机在隐身突防、制空、空中遮断等方面表现突出。()",
     "options": [
@@ -3280,10 +4233,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      253
+    ],
+    "duplicateCount": 1,
+    "seq": 223
   },
   {
-    "id": 254,
+    "id": 224,
     "type": "judge",
     "question": "中华人民共和国中央军事委员会具有统一指挥全国武装力量的国防领导职责权限。()",
     "options": [
@@ -3292,10 +4250,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      254,
+      491
+    ],
+    "duplicateCount": 2,
+    "seq": 224
   },
   {
-    "id": 255,
+    "id": 225,
     "type": "judge",
     "question": "中国从过去的吸收借鉴和被动接受,发展为越来越多地展示自身理念、提出主张、增加贡献和主动塑造。()",
     "options": [
@@ -3304,10 +4268,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      255,
+      636
+    ],
+    "duplicateCount": 2,
+    "seq": 225
   },
   {
-    "id": 256,
+    "id": 226,
     "type": "judge",
     "question": "战争不会造成社会财富的巨大损失。()",
     "options": [
@@ -3316,10 +4286,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      256,
+      579
+    ],
+    "duplicateCount": 2,
+    "seq": 226
   },
   {
-    "id": 257,
+    "id": 227,
     "type": "judge",
     "question": "俄罗斯大幅强化与叙利亚、印度、越南等战略支点国家合作,积极介入并发挥伊朗核问题和叙利亚危机的地缘战略杠杆作用。()",
     "options": [
@@ -3328,10 +4304,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      257,
+      578
+    ],
+    "duplicateCount": 2,
+    "seq": 227
   },
   {
-    "id": 258,
+    "id": 228,
     "type": "judge",
     "question": "没有体制优势,先进的技术和武器系统只能带来局部的、战术上的优势,而无法转变为战略上的军事优势。()",
     "options": [
@@ -3340,10 +4322,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      258
+    ],
+    "duplicateCount": 1,
+    "seq": 228
   },
   {
-    "id": 259,
+    "id": 229,
     "type": "judge",
     "question": "国防法规所保护的国防利益,是关系国家兴衰存亡的、最根本的国家利益,因而对危害国防利益的犯罪实行比较严厉的处罚。()",
     "options": [
@@ -3352,10 +4339,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      259
+    ],
+    "duplicateCount": 1,
+    "seq": 229
   },
   {
-    "id": 260,
+    "id": 230,
     "type": "judge",
     "question": "中国人民解放军陆军是人民解放军的主要军种,是陆地作战的主力,是人民解放军各军兵种中历史最久,在新中国建立前后的历次作战中发挥最出色,也是社会主义现代化建设和各种抢险救灾中的中坚力量。()",
     "options": [
@@ -3364,10 +4356,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      260,
+      573
+    ],
+    "duplicateCount": 2,
+    "seq": 230
   },
   {
-    "id": 261,
+    "id": 231,
     "type": "judge",
     "question": "20世纪90年代是新军事革命的启动和探索阶段。()",
     "options": [
@@ -3376,10 +4374,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      261,
+      508
+    ],
+    "duplicateCount": 2,
+    "seq": 231
   },
   {
-    "id": 262,
+    "id": 232,
     "type": "judge",
     "question": "信息化装备是采用现代信息技术,具有单一或多种储存功能的装备。()",
     "options": [
@@ -3388,10 +4392,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      262,
+      577
+    ],
+    "duplicateCount": 2,
+    "seq": 232
   },
   {
-    "id": 263,
+    "id": 233,
     "type": "judge",
     "question": "隋唐时期,形成了由“律、令、格、式”构成的比较完备的军事法规体系。()",
     "options": [
@@ -3400,10 +4410,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      263,
+      483
+    ],
+    "duplicateCount": 2,
+    "seq": 233
   },
   {
-    "id": 264,
+    "id": 234,
     "type": "judge",
     "question": "战争起因与战争根源不同。()",
     "options": [
@@ -3412,10 +4428,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      264,
+      588
+    ],
+    "duplicateCount": 2,
+    "seq": 234
   },
   {
-    "id": 265,
+    "id": 235,
     "type": "judge",
     "question": "国防的目的是保卫国家的主权、统一、领土完整和安全。()",
     "options": [
@@ -3424,10 +4446,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      265,
+      615
+    ],
+    "duplicateCount": 2,
+    "seq": 235
   },
   {
-    "id": 266,
+    "id": 236,
     "type": "judge",
     "question": "国防法规与其他法律相比,出于威慑力的考虑,国防法规的公开程度比较高。()",
     "options": [
@@ -3436,10 +4464,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      266,
+      478
+    ],
+    "duplicateCount": 2,
+    "seq": 236
   },
   {
-    "id": 267,
+    "id": 237,
     "type": "judge",
     "question": "《战争论》中认为:在战争所能追求的目的中,消灭敌人军队永远是最高的目的。()",
     "options": [
@@ -3448,10 +4482,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      267,
+      495
+    ],
+    "duplicateCount": 2,
+    "seq": 237
   },
   {
-    "id": 268,
+    "id": 238,
     "type": "judge",
     "question": "第二次军事变革是火药兵器取代金属兵器,建立工场手工业时代军事体系的火药化军事变革,也称为热兵器军事革命,产生了热兵器战争。()",
     "options": [
@@ -3460,10 +4500,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      268
+    ],
+    "duplicateCount": 1,
+    "seq": 238
   },
   {
-    "id": 269,
+    "id": 239,
     "type": "judge",
     "question": "进入21世纪后是新军事革命的稳步发展阶段。()",
     "options": [
@@ -3472,10 +4517,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      269,
+      539
+    ],
+    "duplicateCount": 2,
+    "seq": 239
   },
   {
-    "id": 270,
+    "id": 240,
     "type": "judge",
     "question": "民兵工作条例属于国防法规体系中的规章层次。()",
     "options": [
@@ -3484,10 +4535,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      270,
+      516
+    ],
+    "duplicateCount": 2,
+    "seq": 240
   },
   {
-    "id": 271,
+    "id": 241,
     "type": "judge",
     "question": "依据我国国防立法的权限通常将国防法规划分为法律、法规、规章和地方性法规等四个层次。()",
     "options": [
@@ -3496,10 +4553,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      271
+    ],
+    "duplicateCount": 1,
+    "seq": 241
   },
   {
-    "id": 272,
+    "id": 242,
     "type": "judge",
     "question": "海湾战争之后的几场局部战争加速向信息化战争演变。()",
     "options": [
@@ -3508,22 +4570,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 273,
-    "type": "judge",
-    "question": "外国军事思想主要指西方奴隶社会、封建社会、资本主义社会时期的政治家、思想家和军事家关于战争、军队等一系列军事问题的理性认识,是西方国家各历史阶段军事实践经验的理论升华。()",
-    "options": [
-      "对",
-      "错"
+    "subject": "军事理论",
+    "originalIds": [
+      272
     ],
-    "answer": "对",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 242
   },
   {
-    "id": 274,
+    "id": 243,
     "type": "judge",
     "question": "从1931年日本侵略者侵占我国东北,到1945年日本签字投降的14年,是中国共产党及其领导的人民武装坚持抗日斗争并最终夺取伟大胜利的历史时期。()",
     "options": [
@@ -3532,10 +4587,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      274,
+      482
+    ],
+    "duplicateCount": 2,
+    "seq": 243
   },
   {
-    "id": 275,
+    "id": 244,
     "type": "judge",
     "question": "人民解放军动员主要包括陆军、海军、空军、火箭军的现役部队和预备役部队的动员。()",
     "options": [
@@ -3544,10 +4605,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      275
+    ],
+    "duplicateCount": 1,
+    "seq": 244
   },
   {
-    "id": 276,
+    "id": 245,
     "type": "judge",
     "question": "信息化战争中的战场能量释放主要依靠信息主导。()",
     "options": [
@@ -3556,22 +4622,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 277,
-    "type": "judge",
-    "question": "邓小平新时期军队建设思想提出军队建设立足点的转变,即从随时准备应付大战直接威胁的临战状态,转到大战较长时间打不起来的和平时期建设上来。()",
-    "options": [
-      "对",
-      "错"
+    "subject": "军事理论",
+    "originalIds": [
+      276
     ],
-    "answer": "对",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 245
   },
   {
-    "id": 278,
+    "id": 246,
     "type": "judge",
     "question": "中国人民解放军是中国共产党缔造和领导的,是我国人民民主专政的坚强柱石,是我国武装力量的主要组成部分。()",
     "options": [
@@ -3580,10 +4639,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      278,
+      595
+    ],
+    "duplicateCount": 2,
+    "seq": 246
   },
   {
-    "id": 279,
+    "id": 247,
     "type": "judge",
     "question": "党对军队绝对领导是人民军队建军之本、强军之魂。()",
     "options": [
@@ -3592,10 +4657,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      279,
+      474
+    ],
+    "duplicateCount": 2,
+    "seq": 247
   },
   {
-    "id": 280,
+    "id": 248,
     "type": "judge",
     "question": "战略支援部队包括情报侦察、卫星管理、电子对抗、网络攻防、心理战等五大部分。()",
     "options": [
@@ -3604,10 +4675,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      280,
+      499
+    ],
+    "duplicateCount": 2,
+    "seq": 248
   },
   {
-    "id": 281,
+    "id": 249,
     "type": "judge",
     "question": "现代国防是新技术的国防。()",
     "options": [
@@ -3616,10 +4693,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      281,
+      603
+    ],
+    "duplicateCount": 2,
+    "seq": 249
   },
   {
-    "id": 282,
+    "id": 250,
     "type": "judge",
     "question": "中国人民解放军陆军是人民解放军的主要军种,是陆地作战的主力,是人民解放军各军兵种中历史最久,在新中国建立前后的历次作战中发挥最出色的,也是社会主义现代化建设和各种抢险救灾中的中坚力量。()",
     "options": [
@@ -3628,10 +4711,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      282
+    ],
+    "duplicateCount": 1,
+    "seq": 250
   },
   {
-    "id": 283,
+    "id": 251,
     "type": "judge",
     "question": "“兵者,国之大事,死生之地,存亡之道,不可不察也。”这句话出自《孙子兵法》。()",
     "options": [
@@ -3640,10 +4728,33 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      283
+    ],
+    "duplicateCount": 1,
+    "seq": 251,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 284,
+    "id": 252,
     "type": "judge",
     "question": "工业革命奠定了机械化战争的物质基础。()",
     "options": [
@@ -3652,10 +4763,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      284,
+      521
+    ],
+    "duplicateCount": 2,
+    "seq": 252
   },
   {
-    "id": 285,
+    "id": 253,
     "type": "judge",
     "question": "构建人类命运共同体强调,在经济上,要同舟共济,促进贸易和投资自由化便利化,推动经济全球化朝着更加开放、包容、普惠、平衡、共赢的方向发展。()",
     "options": [
@@ -3664,10 +4781,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      285,
+      532
+    ],
+    "duplicateCount": 2,
+    "seq": 253
   },
   {
-    "id": 286,
+    "id": 254,
     "type": "judge",
     "question": "伊拉克战争中,美军在实战中检验了一体化指挥系统的建设成果,并对“全球信息栅格”和“网络中心战”等进行了初步的实战检验。()",
     "options": [
@@ -3676,10 +4799,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      286
+    ],
+    "duplicateCount": 1,
+    "seq": 254
   },
   {
-    "id": 287,
+    "id": 255,
     "type": "judge",
     "question": "信息化战争的主要作战方式:体系对抗,信息攻防(信息战)。()",
     "options": [
@@ -3688,10 +4816,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      287,
+      627
+    ],
+    "duplicateCount": 2,
+    "seq": 255
   },
   {
-    "id": 288,
+    "id": 256,
     "type": "judge",
     "question": "先进的军事技术是军事革命的物质技术基础和前提。()",
     "options": [
@@ -3700,10 +4834,35 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      288,
+      641
+    ],
+    "duplicateCount": 2,
+    "seq": 256
   },
   {
-    "id": 289,
+    "id": 257,
+    "type": "judge",
+    "question": "邓小平新时期军队建设思想提出:军队建设立足点的转变,即从随时准备应付大战直接威胁的临战状态,转到大战较长时间打不起来的和平时期建设上来。()",
+    "options": [
+      "对",
+      "错"
+    ],
+    "answer": "对",
+    "analysis": "",
+    "subject": "军事理论",
+    "originalIds": [
+      277,
+      289,
+      607
+    ],
+    "duplicateCount": 3,
+    "seq": 257
+  },
+  {
+    "id": 258,
     "type": "judge",
     "question": "江泽民国防和军队建设思想提出“五句话,总要求”,即政治合格、军事过硬、作风优良、纪律严明、保障有力。()",
     "options": [
@@ -3712,10 +4871,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      290,
+      619
+    ],
+    "duplicateCount": 2,
+    "seq": 258
   },
   {
-    "id": 290,
+    "id": 259,
     "type": "judge",
     "question": "中国大运河,世界文化遗产,始建于春秋时期。()",
     "options": [
@@ -3724,10 +4889,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      291
+    ],
+    "duplicateCount": 1,
+    "seq": 259
   },
   {
-    "id": 291,
+    "id": 260,
     "type": "judge",
     "question": "政治动员是国防动员的一项重要内容,并为其他领域的动员活动提供思想和组织保证。()",
     "options": [
@@ -3736,10 +4906,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      292,
+      512
+    ],
+    "duplicateCount": 2,
+    "seq": 260
   },
   {
-    "id": 292,
+    "id": 261,
     "type": "judge",
     "question": "一架预警机的警戒范围相当于30部地面警戒雷达,其工作效率相当于2个~3个地面雷达团。()",
     "options": [
@@ -3748,10 +4924,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      293
+    ],
+    "duplicateCount": 1,
+    "seq": 261
   },
   {
-    "id": 293,
+    "id": 262,
     "type": "judge",
     "question": "氢弹就是把核装料加热至一定的高温而使之发生聚变反应从而释放出巨大能量的核武器,亦称聚变弹或热核弹。()",
     "options": [
@@ -3760,10 +4941,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      294,
+      475
+    ],
+    "duplicateCount": 2,
+    "seq": 262
   },
   {
-    "id": 294,
+    "id": 263,
     "type": "judge",
     "question": "在我国夏、商、周时代,就产生了最初形态的兵役法和兵役制度。()",
     "options": [
@@ -3772,10 +4959,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      295,
+      576
+    ],
+    "duplicateCount": 2,
+    "seq": 263
   },
   {
-    "id": 295,
+    "id": 264,
     "type": "judge",
     "question": "国防动员实施后,国家需要把交通运输部门迅速转入战时体制。()",
     "options": [
@@ -3784,10 +4977,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      296,
+      534
+    ],
+    "duplicateCount": 2,
+    "seq": 264
   },
   {
-    "id": 296,
+    "id": 265,
     "type": "judge",
     "question": "古田会议决议的中心内容强调要重视加强思想政治建设。()",
     "options": [
@@ -3796,10 +4995,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      297,
+      511
+    ],
+    "duplicateCount": 2,
+    "seq": 265
   },
   {
-    "id": 297,
+    "id": 266,
     "type": "judge",
     "question": "社会变革是新军事变革的基本前提。()",
     "options": [
@@ -3808,10 +5013,33 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      298
+    ],
+    "duplicateCount": 1,
+    "seq": 266,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 298,
+    "id": 267,
     "type": "judge",
     "question": "中国属于自卫型国防的国家。()",
     "options": [
@@ -3820,10 +5048,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      299
+    ],
+    "duplicateCount": 1,
+    "seq": 267
   },
   {
-    "id": 299,
+    "id": 268,
     "type": "judge",
     "question": "2017年1月22日,中共中央政治局召开会议,决定设立中央军民融合发展委员会。()",
     "options": [
@@ -3832,10 +5065,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      300,
+      529
+    ],
+    "duplicateCount": 2,
+    "seq": 268
   },
   {
-    "id": 300,
+    "id": 269,
     "type": "judge",
     "question": "推进军民融合深度发展,必须立足国情军情,走出中国特色军民融合道路。()",
     "options": [
@@ -3844,10 +5083,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      301,
+      590
+    ],
+    "duplicateCount": 2,
+    "seq": 269
   },
   {
-    "id": 301,
+    "id": 270,
     "type": "judge",
     "question": "新形势下,着眼我军能打杖、打胜仗的要求,党中央、中央军委对培养联合作战指挥人才高度重视。()",
     "options": [
@@ -3856,10 +5101,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      302,
+      500
+    ],
+    "duplicateCount": 2,
+    "seq": 270
   },
   {
-    "id": 302,
+    "id": 271,
     "type": "judge",
     "question": "国防动员起着力量凝聚器和力量转换器的作用。()",
     "options": [
@@ -3868,10 +5119,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      303,
+      501
+    ],
+    "duplicateCount": 2,
+    "seq": 271
   },
   {
-    "id": 303,
+    "id": 272,
     "type": "judge",
     "question": "综合电子信息系统将所有作战要素集合成一个作战体系,极大地提升了作战效能。",
     "options": [
@@ -3880,10 +5137,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      304
+    ],
+    "duplicateCount": 1,
+    "seq": 272
   },
   {
-    "id": 304,
+    "id": 273,
     "type": "judge",
     "question": "战争不是社会发展的产物。()",
     "options": [
@@ -3892,10 +5154,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      305,
+      621
+    ],
+    "duplicateCount": 2,
+    "seq": 273
   },
   {
-    "id": 305,
+    "id": 274,
     "type": "judge",
     "question": "信息化装备极大提升了军队的作战能力,改变着作战力量的运用方式,从而推动作战样式发生演变。( )",
     "options": [
@@ -3904,10 +5172,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      306,
+      612
+    ],
+    "duplicateCount": 2,
+    "seq": 274
   },
   {
-    "id": 306,
+    "id": 275,
     "type": "judge",
     "question": "政治建军是我军的立军之本,任何时候任何情况下都不能有丝毫松懈。()",
     "options": [
@@ -3916,10 +5190,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      307,
+      630
+    ],
+    "duplicateCount": 2,
+    "seq": 275
   },
   {
-    "id": 307,
+    "id": 276,
     "type": "judge",
     "question": "武装警察部队动员的主要内容,包括武装现役部队人员,以及相应的武器装备、后勤和技术勤务保障动员。()",
     "options": [
@@ -3928,10 +5208,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      308,
+      536
+    ],
+    "duplicateCount": 2,
+    "seq": 276
   },
   {
-    "id": 308,
+    "id": 277,
     "type": "judge",
     "question": "人民军队的建军宗旨是全心全意为人民服务。()",
     "options": [
@@ -3940,10 +5226,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      309,
+      611
+    ],
+    "duplicateCount": 2,
+    "seq": 277
   },
   {
-    "id": 309,
+    "id": 278,
     "type": "judge",
     "question": "军事思想具有鲜明的阶级性、实践性、继承性和时代性。()",
     "options": [
@@ -3952,10 +5244,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      310,
+      558
+    ],
+    "duplicateCount": 2,
+    "seq": 278
   },
   {
-    "id": 310,
+    "id": 279,
     "type": "judge",
     "question": "库尔斯克战役是苏德之间的一次战役。()",
     "options": [
@@ -3964,10 +5262,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      311,
+      468
+    ],
+    "duplicateCount": 2,
+    "seq": 279
   },
   {
-    "id": 311,
+    "id": 280,
     "type": "judge",
     "question": "国际力量消长变化是国际形势演变的基本动力。()",
     "options": [
@@ -3976,10 +5280,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      312,
+      553
+    ],
+    "duplicateCount": 2,
+    "seq": 280
   },
   {
-    "id": 312,
+    "id": 281,
     "type": "judge",
     "question": "微波武器的“弹药”是激光,主要利用激光束的能量攻击目标,直接杀伤破坏目标或使之丧失效能。()",
     "options": [
@@ -3988,10 +5298,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      313,
+      642
+    ],
+    "duplicateCount": 2,
+    "seq": 281
   },
   {
-    "id": 313,
+    "id": 282,
     "type": "judge",
     "question": "马克思主义认为,法不是从来就有的,也不是永恒存在的,而是人类社会发展到一定历史阶段才出现的社会现象。()",
     "options": [
@@ -4000,10 +5316,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      314
+    ],
+    "duplicateCount": 1,
+    "seq": 282
   },
   {
-    "id": 314,
+    "id": 283,
     "type": "judge",
     "question": "1995年,钱学森在国防科工委科技学术交流会上的书面发言中指出,现阶段和即将到来的战争形式是核威慑下的信息化战争。()",
     "options": [
@@ -4012,10 +5333,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      315,
+      586
+    ],
+    "duplicateCount": 2,
+    "seq": 283
   },
   {
-    "id": 315,
+    "id": 284,
     "type": "judge",
     "question": "信息技术的发展使得精确打击兵器正逐渐成为军队武器装备的主体。",
     "options": [
@@ -4024,10 +5351,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      316
+    ],
+    "duplicateCount": 1,
+    "seq": 284
   },
   {
-    "id": 316,
+    "id": 285,
     "type": "judge",
     "question": "邓小平新时期军队建设思想提出,军队建设目标是把我军建设成为一支强大的现代化、正规化的革命军队。()",
     "options": [
@@ -4036,10 +5368,17 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      317,
+      527,
+      643
+    ],
+    "duplicateCount": 3,
+    "seq": 285
   },
   {
-    "id": 317,
+    "id": 286,
     "type": "judge",
     "question": "1947年7月,人民解放军由战略防御转入战略进攻,接着连续进行了辽沈、淮海、平津三大战役,基本上消灭了国民党军主力。()",
     "options": [
@@ -4048,10 +5387,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      318,
+      507
+    ],
+    "duplicateCount": 2,
+    "seq": 286
   },
   {
-    "id": 318,
+    "id": 287,
     "type": "judge",
     "question": "马克思主义认为,法不是从来就有的,也不会永恒存在的,而是人类社会发展到一定历史阶段才出现的社会现象。()",
     "options": [
@@ -4060,10 +5405,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      319,
+      613
+    ],
+    "duplicateCount": 2,
+    "seq": 287
   },
   {
-    "id": 319,
+    "id": 288,
     "type": "judge",
     "question": "国防设施是指国家直接用于国防目的的建筑、场地、设备、人员。()",
     "options": [
@@ -4072,10 +5423,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      320,
+      514
+    ],
+    "duplicateCount": 2,
+    "seq": 288
   },
   {
-    "id": 320,
+    "id": 289,
     "type": "judge",
     "question": "1927-1937年间的十年,是艰苦卓绝的土地革命战争时期,也是人民军队从无到有,逐渐成长并开始走向成熟的重要时期。()",
     "options": [
@@ -4084,10 +5441,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      321,
+      618
+    ],
+    "duplicateCount": 2,
+    "seq": 289
   },
   {
-    "id": 321,
+    "id": 290,
     "type": "judge",
     "question": "激光武器的“弹药”是激光,主要利用激光束的能量攻击目标,直接杀伤破坏目标或使之丧失效能。()",
     "options": [
@@ -4096,10 +5459,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      322,
+      625
+    ],
+    "duplicateCount": 2,
+    "seq": 290
   },
   {
-    "id": 322,
+    "id": 291,
     "type": "judge",
     "question": "我国国防战略目标是:巩固国防,防备和抵御侵略;制止分裂,实现祖国完全统一;制止武装颠覆,维护社会稳定;加强国防建设,实现国防和军队现代化;维护世界和平,反对侵略扩张。()",
     "options": [
@@ -4108,10 +5477,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      323,
+      624
+    ],
+    "duplicateCount": 2,
+    "seq": 291
   },
   {
-    "id": 323,
+    "id": 292,
     "type": "judge",
     "question": "科技进步是国防强大的重要保证。()",
     "options": [
@@ -4120,10 +5495,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      324,
+      520
+    ],
+    "duplicateCount": 2,
+    "seq": 292
   },
   {
-    "id": 324,
+    "id": 293,
     "type": "judge",
     "question": "20世纪70年代初到80年代,苏军总参谋长奥加尔科夫等人敏锐地看到军事领域悄然发生的变化,预见并提出了“军事技术革命”的概念,被称为“奥加尔科夫革命”。()",
     "options": [
@@ -4132,10 +5513,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      325,
+      465
+    ],
+    "duplicateCount": 2,
+    "seq": 293
   },
   {
-    "id": 325,
+    "id": 294,
     "type": "judge",
     "question": "机械化战争不是人类战争形态发展的必经阶段。()",
     "options": [
@@ -4144,10 +5531,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      326,
+      488
+    ],
+    "duplicateCount": 2,
+    "seq": 294
   },
   {
-    "id": 326,
+    "id": 295,
     "type": "judge",
     "question": "信息技术群主要由信息基础技术和信息系统技术两部分组成。()",
     "options": [
@@ -4156,10 +5549,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      327,
+      470
+    ],
+    "duplicateCount": 2,
+    "seq": 295
   },
   {
-    "id": 327,
+    "id": 296,
     "type": "judge",
     "question": "20世纪70年代初到80年代是新军事变革的酝酿阶段。()",
     "options": [
@@ -4168,10 +5567,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      328,
+      634
+    ],
+    "duplicateCount": 2,
+    "seq": 296
   },
   {
-    "id": 328,
+    "id": 297,
     "type": "judge",
     "question": "按照国防动员的科技含量划分,可分为粗放动员和精确动员。()",
     "options": [
@@ -4180,10 +5585,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      329,
+      604
+    ],
+    "duplicateCount": 2,
+    "seq": 297
   },
   {
-    "id": 329,
+    "id": 298,
     "type": "judge",
     "question": "海湾战争中,多国部队部署了230艘舰艇,美海军投人了6个航母战斗群、400多架舰载机和240多架海军陆战队飞机以及大量的直升机。()",
     "options": [
@@ -4192,10 +5603,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      330,
+      467
+    ],
+    "duplicateCount": 2,
+    "seq": 298
   },
   {
-    "id": 330,
+    "id": 299,
     "type": "judge",
     "question": "精确制导武器通常可以分为导弹和精确制导弹药。()",
     "options": [
@@ -4204,10 +5621,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      331
+    ],
+    "duplicateCount": 1,
+    "seq": 299
   },
   {
-    "id": 331,
+    "id": 300,
     "type": "judge",
     "question": "1947年7月,解放军军由战略防御转入战略进攻,接着连续进行了辽沈、淮海、平津三大战役,基本上消灭了国民党军主力。()",
     "options": [
@@ -4216,10 +5638,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      332,
+      486
+    ],
+    "duplicateCount": 2,
+    "seq": 300
   },
   {
-    "id": 332,
+    "id": 301,
     "type": "judge",
     "question": "战争是国家或政治集团之间为了一定的政治、经济等目的,使用武装力量进行的大规模激烈交战的军事斗争,是解决国家、政治集团、阶级、民族、宗教之间矛盾冲突的最高形式。()",
     "options": [
@@ -4228,10 +5656,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      333
+    ],
+    "duplicateCount": 1,
+    "seq": 301
   },
   {
-    "id": 333,
+    "id": 302,
     "type": "judge",
     "question": "胡锦涛国防和军队建设思想提出新时期我军建设的主要矛盾是现代化水平与打赢信息化条件下局部战争的要求还不相适应,军事能力与履行新世纪新阶段我军历史使命的要求还不相适应。()",
     "options": [
@@ -4240,10 +5673,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      334,
+      513
+    ],
+    "duplicateCount": 2,
+    "seq": 302
   },
   {
-    "id": 334,
+    "id": 303,
     "type": "judge",
     "question": "朝鲜战争和越南战争的成功,促使了美国开始寻求一种更加行之有效的作战方式。()",
     "options": [
@@ -4252,10 +5691,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      335,
+      562
+    ],
+    "duplicateCount": 2,
+    "seq": 303
   },
   {
-    "id": 335,
+    "id": 304,
     "type": "judge",
     "question": "江泽民国防和军队建设思想提出国家经济建设与国防军队建设要两头兼顾、协调发展的思想。()",
     "options": [
@@ -4264,10 +5709,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      336,
+      490
+    ],
+    "duplicateCount": 2,
+    "seq": 304
   },
   {
-    "id": 336,
+    "id": 305,
     "type": "judge",
     "question": "中国共产党是我军唯一的独立的领导力量,我军必须无条件地置于党的领导之下。()",
     "options": [
@@ -4276,10 +5727,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      337,
+      637
+    ],
+    "duplicateCount": 2,
+    "seq": 305
   },
   {
-    "id": 337,
+    "id": 306,
     "type": "judge",
     "question": "国防动员要依据国家发布的动员令和动员计划组织实施。()",
     "options": [
@@ -4288,10 +5745,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      338,
+      585
+    ],
+    "duplicateCount": 2,
+    "seq": 306
   },
   {
-    "id": 338,
+    "id": 307,
     "type": "judge",
     "question": "目前国内暴恐活动仍有发生,我国维护社会稳定压力增大。()",
     "options": [
@@ -4300,10 +5763,33 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      339
+    ],
+    "duplicateCount": 1,
+    "seq": 307,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 339,
+    "id": 308,
     "type": "judge",
     "question": "在长期的社会发展过程中,对法的起源问题,存在过神创说、暴力说、契约说、发展说等。()",
     "options": [
@@ -4312,10 +5798,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      340,
+      472
+    ],
+    "duplicateCount": 2,
+    "seq": 308
   },
   {
-    "id": 340,
+    "id": 309,
     "type": "judge",
     "question": "国防动员是战争潜力转化为实力的基本保障。()",
     "options": [
@@ -4324,10 +5816,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      341,
+      548
+    ],
+    "duplicateCount": 2,
+    "seq": 309
   },
   {
-    "id": 341,
+    "id": 310,
     "type": "judge",
     "question": "《古田会议决议》的中心内容强调要重视加强思想政治建设。( )",
     "options": [
@@ -4336,10 +5834,33 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      342
+    ],
+    "duplicateCount": 1,
+    "seq": 310,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 342,
+    "id": 311,
     "type": "judge",
     "question": "强军目标是建设一支听党指挥、能打胜仗、作风优良的人民军队。()",
     "options": [
@@ -4348,10 +5869,33 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      343
+    ],
+    "duplicateCount": 1,
+    "seq": 311,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 343,
+    "id": 312,
     "type": "judge",
     "question": "国民经济动员主要包括工业动员、农业动员、贸易动员、财政金融动员、邮电通信、科学技术动员和医疗卫生动员等。()",
     "options": [
@@ -4360,10 +5904,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      344,
+      561
+    ],
+    "duplicateCount": 2,
+    "seq": 312
   },
   {
-    "id": 344,
+    "id": 313,
     "type": "judge",
     "question": "构建人类命运共同体强调,在安全上,要坚持以对话解决争端、以协商化解分歧,统筹应对传统和非传统安全威胁,反对一切形式的恐怖主义。()",
     "options": [
@@ -4372,10 +5922,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      345,
+      477
+    ],
+    "duplicateCount": 2,
+    "seq": 313
   },
   {
-    "id": 345,
+    "id": 314,
     "type": "judge",
     "question": "信息化战争的主要作战方式是体系对抗和信息攻防(信息战)。()",
     "options": [
@@ -4384,10 +5940,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      346,
+      471
+    ],
+    "duplicateCount": 2,
+    "seq": 314
   },
   {
-    "id": 346,
+    "id": 315,
     "type": "judge",
     "question": "现代国防只有单一层次的目标体系。()",
     "options": [
@@ -4396,10 +5958,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      347,
+      569
+    ],
+    "duplicateCount": 2,
+    "seq": 315
   },
   {
-    "id": 347,
+    "id": 316,
     "type": "judge",
     "question": "第二次鸦片战争成为中国由封建社会逐渐沦为半殖民地半封建社会的起点。()",
     "options": [
@@ -4408,10 +5976,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      348
+    ],
+    "duplicateCount": 1,
+    "seq": 316
   },
   {
-    "id": 348,
+    "id": 317,
     "type": "judge",
     "question": "中国共产党的领导是我国国防体制的基本特征。()",
     "options": [
@@ -4420,10 +5993,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      349,
+      504
+    ],
+    "duplicateCount": 2,
+    "seq": 317
   },
   {
-    "id": 349,
+    "id": 318,
     "type": "judge",
     "question": "中国古代战略思想中指出,要实现先胜,就要做到“知”与“积形”。()",
     "options": [
@@ -4432,10 +6011,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      350,
+      602
+    ],
+    "duplicateCount": 2,
+    "seq": 318
   },
   {
-    "id": 350,
+    "id": 319,
     "type": "judge",
     "question": "中国人民解放军陆军是中国共产党最早建立和领导的武装力量，是我军的基础。( )",
     "options": [
@@ -4444,10 +6029,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      351,
+      481
+    ],
+    "duplicateCount": 2,
+    "seq": 319
   },
   {
-    "id": 351,
+    "id": 320,
     "type": "judge",
     "question": "第一次军事变革是金属兵器取代木石兵器,建立农牧时代军事体系的金属化军事革命,也称为冷兵器军事革命,产生了冷兵器战争。()",
     "options": [
@@ -4456,10 +6047,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      352,
+      555
+    ],
+    "duplicateCount": 2,
+    "seq": 320
   },
   {
-    "id": 352,
+    "id": 321,
     "type": "judge",
     "question": "中国古代军事思想,是指中国封建社会时期的政治家、思想家和军事家关于战争、军队等一系列军事问题的理性认识。()",
     "options": [
@@ -4468,10 +6065,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      353,
+      540
+    ],
+    "duplicateCount": 2,
+    "seq": 321
   },
   {
-    "id": 353,
+    "id": 322,
     "type": "judge",
     "question": "国防动员是国家根据国防的需要,使社会诸领域的全部或部分由平时状态转入战时状态或紧急状态所进行的活动。()",
     "options": [
@@ -4480,10 +6083,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      354,
+      541
+    ],
+    "duplicateCount": 2,
+    "seq": 322
   },
   {
-    "id": 354,
+    "id": 323,
     "type": "judge",
     "question": "国家的社会制度和国家政策决定国防的性质。()",
     "options": [
@@ -4492,10 +6101,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      355,
+      646
+    ],
+    "duplicateCount": 2,
+    "seq": 323
   },
   {
-    "id": 355,
+    "id": 324,
     "type": "judge",
     "question": "武器装备的发展推动着军事理论的创新,前瞻性军事理论又牵引着武器装备的发展。()",
     "options": [
@@ -4504,10 +6119,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      356
+    ],
+    "duplicateCount": 1,
+    "seq": 324
   },
   {
-    "id": 356,
+    "id": 325,
     "type": "judge",
     "question": "中国共产党是领导中国社会主义事业的核心力量,在国防事务中发挥着决定性的领导作用。()",
     "options": [
@@ -4516,10 +6136,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      357,
+      564
+    ],
+    "duplicateCount": 2,
+    "seq": 325
   },
   {
-    "id": 357,
+    "id": 326,
     "type": "judge",
     "question": "F-22战斗机是美国洛克希德·马丁公司研制的先进战术战斗机,是第五代战斗机的典型代表,也是美国今后的主力机种。()",
     "options": [
@@ -4528,10 +6154,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      358
+    ],
+    "duplicateCount": 1,
+    "seq": 326
   },
   {
-    "id": 358,
+    "id": 327,
     "type": "judge",
     "question": "我国既是陆地大国,又是海洋大国。()",
     "options": [
@@ -4540,10 +6171,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      359,
+      537
+    ],
+    "duplicateCount": 2,
+    "seq": 327
   },
   {
-    "id": 359,
+    "id": 328,
     "type": "judge",
     "question": "武装力量动员是国家为适应战争或其他重大突发事件的需要,将军队和其他武装组织由战时状态转入平时状态所进行的活动。()",
     "options": [
@@ -4552,10 +6189,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      360,
+      593
+    ],
+    "duplicateCount": 2,
+    "seq": 328
   },
   {
-    "id": 360,
+    "id": 329,
     "type": "judge",
     "question": "从冷战结束后30多年时段看,多极化趋势就是美国“一超独大”地位相对削弱,其他大国及地区强国的国际地位和影响力不断下降。()",
     "options": [
@@ -4564,10 +6207,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      361
+    ],
+    "duplicateCount": 1,
+    "seq": 329
   },
   {
-    "id": 361,
+    "id": 330,
     "type": "judge",
     "question": "全心全意为人民服务是人民军队的唯一宗旨。()",
     "options": [
@@ -4576,10 +6224,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      362,
+      554
+    ],
+    "duplicateCount": 2,
+    "seq": 330
   },
   {
-    "id": 362,
+    "id": 331,
     "type": "judge",
     "question": "古代军事思想的内容包括奴隶社会和封建社会两个时期的军事思想。()",
     "options": [
@@ -4588,10 +6242,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      363
+    ],
+    "duplicateCount": 1,
+    "seq": 331
   },
   {
-    "id": 363,
+    "id": 332,
     "type": "judge",
     "question": "空中作战平台的发展趋势之一:无人作战平台向实用化方向迈进。()",
     "options": [
@@ -4600,10 +6259,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      364,
+      531
+    ],
+    "duplicateCount": 2,
+    "seq": 332
   },
   {
-    "id": 364,
+    "id": 333,
     "type": "judge",
     "question": "国防法规属于一般法,因而在司法程序上实行“军法优先”原则。()",
     "options": [
@@ -4612,10 +6277,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      365,
+      492
+    ],
+    "duplicateCount": 2,
+    "seq": 333
   },
   {
-    "id": 365,
+    "id": 334,
     "type": "judge",
     "question": "现代国防是全民性的国防。()",
     "options": [
@@ -4624,10 +6295,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      366,
+      582
+    ],
+    "duplicateCount": 2,
+    "seq": 334
   },
   {
-    "id": 366,
+    "id": 335,
     "type": "judge",
     "question": "战争潜力是现代国防强弱的一个重要标志。()",
     "options": [
@@ -4636,10 +6313,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      367
+    ],
+    "duplicateCount": 1,
+    "seq": 335
   },
   {
-    "id": 367,
+    "id": 336,
     "type": "judge",
     "question": "国防外交活动主要是指国家与国家之间为了安全目的而开展的外交活动。()",
     "options": [
@@ -4648,10 +6330,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      368,
+      515
+    ],
+    "duplicateCount": 2,
+    "seq": 336
   },
   {
-    "id": 368,
+    "id": 337,
     "type": "judge",
     "question": "世界多极化,实质就是世界范围内的力量分布从一个中心向更多中心扩散和聚集。()",
     "options": [
@@ -4660,10 +6348,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      369,
+      551
+    ],
+    "duplicateCount": 2,
+    "seq": 337
   },
   {
-    "id": 369,
+    "id": 338,
     "type": "judge",
     "question": "机械化战争的基本作战样式是小纵深联合作战。()",
     "options": [
@@ -4672,10 +6366,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      370,
+      506
+    ],
+    "duplicateCount": 2,
+    "seq": 338
   },
   {
-    "id": 370,
+    "id": 339,
     "type": "judge",
     "question": "“构建人类命运共同体”伟大构想将“世界历史”理论转化为实践,并且提升到新的历史高度,引导人类顺应时代潮流。()",
     "options": [
@@ -4684,10 +6384,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      371,
+      628
+    ],
+    "duplicateCount": 2,
+    "seq": 339
   },
   {
-    "id": 371,
+    "id": 340,
     "type": "judge",
     "question": "中国民兵是脱离生产的群众性武装力量,是中华人民共和国武装力量的组成部分。()",
     "options": [
@@ -4696,10 +6402,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      372
+    ],
+    "duplicateCount": 1,
+    "seq": 340
   },
   {
-    "id": 372,
+    "id": 341,
     "type": "judge",
     "question": "中国人民解放军陆军下辖东部战区陆军、南部战区陆军、西部战区陆军、北部战区陆军和中部战区陆军。()",
     "options": [
@@ -4708,10 +6419,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      373,
+      497
+    ],
+    "duplicateCount": 2,
+    "seq": 341
   },
   {
-    "id": 373,
+    "id": 342,
     "type": "judge",
     "question": "现代国防是一种国家行为,但不是一种国际行为。()",
     "options": [
@@ -4720,10 +6437,17 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      374,
+      375,
+      617
+    ],
+    "duplicateCount": 3,
+    "seq": 342
   },
   {
-    "id": 374,
+    "id": 343,
     "type": "judge",
     "question": "新军事革命仅仅局限于几个发达国家。()",
     "options": [
@@ -4732,10 +6456,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      376,
+      556
+    ],
+    "duplicateCount": 2,
+    "seq": 343
   },
   {
-    "id": 375,
+    "id": 344,
     "type": "judge",
     "question": "信息化战争是新军事革命的必然结果。()",
     "options": [
@@ -4744,10 +6474,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      377,
+      633
+    ],
+    "duplicateCount": 2,
+    "seq": 344
   },
   {
-    "id": 376,
+    "id": 345,
     "type": "judge",
     "question": "胡锦涛国防和军队建设思想的主题是有效履行新世纪新阶段我军历史使命。()",
     "options": [
@@ -4756,10 +6492,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      378,
+      549
+    ],
+    "duplicateCount": 2,
+    "seq": 345
   },
   {
-    "id": 377,
+    "id": 346,
     "type": "judge",
     "question": "中华人民共和国女性公民年满18周岁必须进行兵役登记。()",
     "options": [
@@ -4768,10 +6510,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      379,
+      648
+    ],
+    "duplicateCount": 2,
+    "seq": 346
   },
   {
-    "id": 378,
+    "id": 347,
     "type": "judge",
     "question": "公民的国防义务是指由宪法和法律规定的公民在国防活动中必须履行的责任。()",
     "options": [
@@ -4780,10 +6528,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      380,
+      530
+    ],
+    "duplicateCount": 2,
+    "seq": 347
   },
   {
-    "id": 379,
+    "id": 348,
     "type": "judge",
     "question": "打牢国防动员的思想基础,必须加强全民国防教育。()",
     "options": [
@@ -4792,10 +6546,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      381,
+      591
+    ],
+    "duplicateCount": 2,
+    "seq": 348
   },
   {
-    "id": 380,
+    "id": 349,
     "type": "judge",
     "question": "战争潜力现代国防强弱的一个重要标志。()",
     "options": [
@@ -4804,10 +6564,16 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      382,
+      528
+    ],
+    "duplicateCount": 2,
+    "seq": 349
   },
   {
-    "id": 381,
+    "id": 350,
     "type": "judge",
     "question": "参加民兵组织,服预备役,以及高等院校和高级中学学生参加军事训练,是我国应征公民在军队之外履行兵役义务的普遍形式。()",
     "options": [
@@ -4815,11 +6581,55 @@
       "错"
     ],
     "answer": "对",
-    "analysis": "",
-    "slots": []
+    "analysis": "[已裁决] 民兵、预备役与学生军训同属应征公民在军队外履行兵役义务的普遍形式。",
+    "subject": "军事理论",
+    "originalIds": [
+      383,
+      395,
+      519
+    ],
+    "duplicateCount": 3,
+    "seq": 350
   },
   {
-    "id": 382,
+    "id": 351,
+    "type": "judge",
+    "question": "外国军事思想,主要指西方奴隶社会、封建社会、资本主义社会时期的政治家、思想家和军事家关于战争、军队等一系列军事问题的理性认识,是西方国家各历史阶段军事实践经验的理论升华。()",
+    "options": [
+      "对",
+      "错"
+    ],
+    "answer": "对",
+    "analysis": "",
+    "subject": "军事理论",
+    "originalIds": [
+      273,
+      384,
+      581
+    ],
+    "duplicateCount": 3,
+    "seq": 351,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 352,
     "type": "judge",
     "question": "从海湾战争、波黑战争、“沙漠之狐”行动直到科索沃战争,美军都大规模地应用GPS技术,主要是为车、船、飞机等机动作战平台和野战机动部队提供导航定位信息,为精确制导武器进行制导,为特种部队和救援人员指引方向。()",
     "options": [
@@ -4828,10 +6638,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      385,
+      503
+    ],
+    "duplicateCount": 2,
+    "seq": 352
   },
   {
-    "id": 383,
+    "id": 353,
     "type": "judge",
     "question": "海湾战争中,2003年4月5日上午,第3机步师第2旅一个坦克营的20辆M1坦克和10辆M2步兵战车,沿巴格达南部高速公路突入城内,执行侦察任务。由于具有较强的态势感知能力,侦察部队顺利地穿越市中心,并击溃了遭遇的伊军。()",
     "options": [
@@ -4840,10 +6656,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      386,
+      570
+    ],
+    "duplicateCount": 2,
+    "seq": 353
   },
   {
-    "id": 384,
+    "id": 354,
     "type": "judge",
     "question": "依照《兵役法》规定被剥夺政治权利的人,不得服兵役。()",
     "options": [
@@ -4852,10 +6674,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      387,
+      606
+    ],
+    "duplicateCount": 2,
+    "seq": 354
   },
   {
-    "id": 385,
+    "id": 355,
     "type": "judge",
     "question": "联盟型国防是以结盟形式联合一部分国家进行防卫,以弥补自身国防力量的不足。()",
     "options": [
@@ -4864,10 +6692,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      388,
+      509
+    ],
+    "duplicateCount": 2,
+    "seq": 355
   },
   {
-    "id": 386,
+    "id": 356,
     "type": "judge",
     "question": "所谓隐身化,就是使各种新型武器装备具有对抗雷达、红外、声音以及可见光探测的特性,提高武器装备的战场生存率和隐蔽突防能力。",
     "options": [
@@ -4876,10 +6710,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      389
+    ],
+    "duplicateCount": 1,
+    "seq": 356
   },
   {
-    "id": 387,
+    "id": 357,
     "type": "judge",
     "question": "军民融合要把中国国防科技工业与民用科技工业相结合,共同形成一个统一的国家科技工业基础,实现军民两部门合作共赢的目标。()",
     "options": [
@@ -4888,10 +6727,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      390,
+      473
+    ],
+    "duplicateCount": 2,
+    "seq": 357
   },
   {
-    "id": 388,
+    "id": 358,
     "type": "judge",
     "question": "内务条令属于国防法规体系中的规章层次。()",
     "options": [
@@ -4900,10 +6745,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      391,
+      496
+    ],
+    "duplicateCount": 2,
+    "seq": 358
   },
   {
-    "id": 389,
+    "id": 359,
     "type": "judge",
     "question": "现代国防是立体的国防。()",
     "options": [
@@ -4912,10 +6763,34 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      392,
+      493
+    ],
+    "duplicateCount": 2,
+    "seq": 359,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 390,
+    "id": 360,
     "type": "judge",
     "question": "征兵工作若干规定属于国防法规体系中的全国性法规层次。()",
     "options": [
@@ -4924,10 +6799,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      393
+    ],
+    "duplicateCount": 1,
+    "seq": 360
   },
   {
-    "id": 391,
+    "id": 361,
     "type": "judge",
     "question": "公民和组织应当保护国防设施,不得破坏、危害国防设施。()",
     "options": [
@@ -4936,10 +6816,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      394,
+      526
+    ],
+    "duplicateCount": 2,
+    "seq": 361
   },
   {
-    "id": 392,
+    "id": 362,
     "type": "judge",
     "question": "现代国防是开放的国防。()",
     "options": [
@@ -4948,10 +6834,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      396,
+      546
+    ],
+    "duplicateCount": 2,
+    "seq": 362
   },
   {
-    "id": 393,
+    "id": 363,
     "type": "judge",
     "question": "我国军民融合经历了初创期、探索期和发展期三个阶段。()",
     "options": [
@@ -4960,10 +6852,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      397
+    ],
+    "duplicateCount": 1,
+    "seq": 363
   },
   {
-    "id": 394,
+    "id": 364,
     "type": "judge",
     "question": "在信息化战争中,精确打击武器的使用不仅提高了作战效能,也大大降低了附带损伤。",
     "options": [
@@ -4972,10 +6869,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      398
+    ],
+    "duplicateCount": 1,
+    "seq": 364
   },
   {
-    "id": 395,
+    "id": 365,
     "type": "judge",
     "question": "所谓精确化,就是利用信息技术提高武器装备的命中精度,从而提高作战效能。",
     "options": [
@@ -4984,55 +6886,85 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      399
+    ],
+    "duplicateCount": 1,
+    "seq": 365
   },
   {
-    "id": 396,
+    "id": 366,
     "type": "essay",
     "question": "坚持总体国家安全观要处理好国家安全中的那五种辩证关系?",
     "options": [],
     "answer": "既重视外部安全,又重视内部安全;既重视国土安全,又重视国民安全;既重视传统安全,又重视非传统安全;既重视发展问题,又重视安全问题;既重视自身安全,又重视共同安全。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      400
+    ],
+    "duplicateCount": 1,
+    "seq": 366
   },
   {
-    "id": 397,
+    "id": 367,
     "type": "essay",
     "question": "我国国防战略目标是什么?",
     "options": [],
     "answer": "巩固国防,防备和抵御侵略;制止分裂,实现祖国完全统一;制止武装颠覆,维护社会稳定;加强国防建设,实现国防和军队现代化;维护世界和平,反对侵略扩张。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      401
+    ],
+    "duplicateCount": 1,
+    "seq": 367
   },
   {
-    "id": 398,
+    "id": 368,
     "type": "essay",
     "question": "请谈谈军事思想的地位作用?",
     "options": [],
     "answer": "军事思想是军事实践的重要行动指南;军事思想是研究各门具体军事学科的理论基础与根本方法;军事思想对其他社会实践有着重要的借鉴意义。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      402
+    ],
+    "duplicateCount": 1,
+    "seq": 368
   },
   {
-    "id": 399,
+    "id": 369,
     "type": "essay",
     "question": "信息化战争的主要特征有哪些?",
     "options": [],
     "answer": "武器装备:信息支撑;能量释放:信息主导;作战目标:三大系统;作战方式:信息攻防;作战焦点:制信息权。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      403
+    ],
+    "duplicateCount": 1,
+    "seq": 369
   },
   {
-    "id": 400,
+    "id": 370,
     "type": "essay",
     "question": "国防法规还具有区别于其他法规的特殊性质,主要表现那四个方面?",
     "options": [],
     "answer": "调整对象的军事性;公开程度的有限性;司法适用的优先性;处罚措施的严厉性。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      404
+    ],
+    "duplicateCount": 1,
+    "seq": 370
   },
   {
-    "id": 401,
+    "id": 371,
     "type": "single",
     "question": "中国人民武装警察部队发展战略要求()。",
     "options": [
@@ -5043,19 +6975,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      405
+    ],
+    "duplicateCount": 1,
+    "seq": 371
   },
   {
-    "id": 402,
-    "type": "single",
-    "question": "机械化战争是指主要使用()",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 403,
+    "id": 372,
     "type": "single",
     "question": "总体国家安全观,以()为基础。.",
     "options": [
@@ -5066,10 +6994,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      407
+    ],
+    "duplicateCount": 1,
+    "seq": 372
   },
   {
-    "id": 404,
+    "id": 373,
     "type": "single",
     "question": "下面哪一个国家已经成为影响我国周边安全环境的最主要外部因素()。",
     "options": [
@@ -5080,19 +7013,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      408
+    ],
+    "duplicateCount": 1,
+    "seq": 373
   },
   {
-    "id": 405,
-    "type": "single",
-    "question": "按照国防动员的( ),",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 406,
+    "id": 374,
     "type": "single",
     "question": "机械化战争的主要作战力量是机械化()。",
     "options": [
@@ -5103,10 +7032,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      410
+    ],
+    "duplicateCount": 1,
+    "seq": 374
   },
   {
-    "id": 407,
+    "id": 375,
     "type": "single",
     "question": "国家安全是安邦定国的重要基石,()是全国各族人民根本利益所在。",
     "options": [
@@ -5117,10 +7051,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      411
+    ],
+    "duplicateCount": 1,
+    "seq": 375
   },
   {
-    "id": 408,
+    "id": 376,
     "type": "single",
     "question": "在人类社会发展过程中，（ ）是国防发展的原始推动力。",
     "options": [
@@ -5131,10 +7070,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      412
+    ],
+    "duplicateCount": 1,
+    "seq": 376
   },
   {
-    "id": 409,
+    "id": 377,
     "type": "single",
     "question": "我国古代国防形成的国防教育思想是()。",
     "options": [
@@ -5145,19 +7089,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      413
+    ],
+    "duplicateCount": 1,
+    "seq": 377
   },
   {
-    "id": 410,
-    "type": "single",
-    "question": "总体国家安全观,以()",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 411,
+    "id": 378,
     "type": "single",
     "question": "中华人民共和国国家最高权力机关是()。",
     "options": [
@@ -5168,24 +7108,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 412,
-    "type": "single",
-    "question": "2015年3月12日习近平在中国十二届全国人大三次会议解放军代表团全体会议上提出把军民融合发展上升为()。",
-    "options": [
-      "国家政策",
-      "国家战略",
-      "国防战略",
-      "国防外交"
+    "subject": "军事理论",
+    "originalIds": [
+      415
     ],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 378
   },
   {
-    "id": 413,
+    "id": 379,
     "type": "single",
     "question": "发展先进的军事科学技术,打牢( )的基础。",
     "options": [
@@ -5196,10 +7127,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      417
+    ],
+    "duplicateCount": 1,
+    "seq": 379
   },
   {
-    "id": 414,
+    "id": 380,
     "type": "single",
     "question": "陆上作战平台的发展趋势:在研制新一代陆上作战平台时全面应用先进()技术。",
     "options": [
@@ -5210,10 +7146,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      418
+    ],
+    "duplicateCount": 1,
+    "seq": 380
   },
   {
-    "id": 415,
+    "id": 381,
     "type": "single",
     "question": "实行常备军和后备力量相结合的制度,打牢( )的基础。",
     "options": [
@@ -5224,10 +7165,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      419
+    ],
+    "duplicateCount": 1,
+    "seq": 381
   },
   {
-    "id": 416,
+    "id": 382,
     "type": "single",
     "question": "中国人民解放军诞生成长于()。",
     "options": [
@@ -5238,28 +7184,15 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      420
+    ],
+    "duplicateCount": 1,
+    "seq": 382
   },
   {
-    "id": 417,
-    "type": "single",
-    "question": "毛泽东军事思想的基础是()。",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 418,
-    "type": "single",
-    "question": "国家为进行战争而开展的宣传、教育、组织工作和外交活动是()。",
-    "options": [],
-    "answer": "D",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 419,
+    "id": 383,
     "type": "single",
     "question": "()是金属兵器取代木石兵器,建立农牧时代军事体系的金属化军事革命,也称为冷兵器军事革命,产生了冷兵器战争。",
     "options": [
@@ -5270,10 +7203,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      423
+    ],
+    "duplicateCount": 1,
+    "seq": 383
   },
   {
-    "id": 420,
+    "id": 384,
     "type": "single",
     "question": "()是国防强大的基础。",
     "options": [
@@ -5284,10 +7222,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      424
+    ],
+    "duplicateCount": 1,
+    "seq": 384
   },
   {
-    "id": 421,
+    "id": 385,
     "type": "single",
     "question": "()曾提出“安全保障钻石构想”,即通过日、澳、印、美4国合作来保护日澳印与美国夏威夷连接形成的菱形区域。",
     "options": [
@@ -5298,10 +7241,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      425
+    ],
+    "duplicateCount": 1,
+    "seq": 385
   },
   {
-    "id": 422,
+    "id": 386,
     "type": "single",
     "question": "()是强军必由之路,创新是引领强军第一动力。",
     "options": [
@@ -5312,10 +7260,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      426
+    ],
+    "duplicateCount": 1,
+    "seq": 386
   },
   {
-    "id": 423,
+    "id": 387,
     "type": "single",
     "question": "孙子提出了军队将帅应当具备的五种德行是()。",
     "options": [
@@ -5326,10 +7279,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      427
+    ],
+    "duplicateCount": 1,
+    "seq": 387
   },
   {
-    "id": 424,
+    "id": 388,
     "type": "single",
     "question": "()是国防赖以确立的精神根基。",
     "options": [
@@ -5340,10 +7298,15 @@
     ],
     "answer": "D",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      428
+    ],
+    "duplicateCount": 1,
+    "seq": 388
   },
   {
-    "id": 425,
+    "id": 389,
     "type": "single",
     "question": "信息化装备使作战时间大大缩短,改变了战争的()观念。",
     "options": [
@@ -5354,19 +7317,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      429
+    ],
+    "duplicateCount": 1,
+    "seq": 389
   },
   {
-    "id": 426,
-    "type": "single",
-    "question": "日本为了颠覆战后秩序和争当全球军事大国,正在冥思苦想暗暗大力备战,重点提升自卫队,并且把()",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 427,
+    "id": 390,
     "type": "single",
     "question": "海湾战争动员的主要特点不包括( )。",
     "options": [
@@ -5377,19 +7336,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      431
+    ],
+    "duplicateCount": 1,
+    "seq": 390
   },
   {
-    "id": 428,
-    "type": "single",
-    "question": "根据我国兵役法的规定，年满十八周岁的男性公民，应当被征集服现役；根据军队需要，可以征集女性公民服现役，年龄要求是（ ）。",
-    "options": [],
-    "answer": "B",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 429,
+    "id": 391,
     "type": "single",
     "question": "下列选项中属于国防法律层次的是()。",
     "options": [
@@ -5400,10 +7355,35 @@
     ],
     "answer": "C",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      433
+    ],
+    "duplicateCount": 1,
+    "seq": 391
   },
   {
-    "id": 430,
+    "id": 392,
+    "type": "single",
+    "question": "2015年3月12日，习近平在中国十二届全国人大三次会议解放军代表团全体会议上提出把军民融合发展上升为()。",
+    "options": [
+      "国家政策",
+      "国家战略",
+      "国防战略",
+      "国防外交"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "军事理论",
+    "originalIds": [
+      416,
+      434
+    ],
+    "duplicateCount": 2,
+    "seq": 392
+  },
+  {
+    "id": 393,
     "type": "single",
     "question": "通过军民深度融合,盘活存量资产,吸引各种渠道资源进入安全领域,促进创新,加快( )升级换代。",
     "options": [
@@ -5414,10 +7394,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      435
+    ],
+    "duplicateCount": 1,
+    "seq": 393
   },
   {
-    "id": 431,
+    "id": 394,
     "type": "single",
     "question": "第一次鸦片战争爆发的时间是()。",
     "options": [
@@ -5428,10 +7413,15 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      436
+    ],
+    "duplicateCount": 1,
+    "seq": 394
   },
   {
-    "id": 432,
+    "id": 395,
     "type": "single",
     "question": "2015年6月金砖国家开发银行在()挂牌成立,对进一步完善多边开发融资体系产生重要推动作用。",
     "options": [
@@ -5442,10 +7432,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      437
+    ],
+    "duplicateCount": 1,
+    "seq": 395
   },
   {
-    "id": 433,
+    "id": 396,
     "type": "single",
     "question": "加强人民防空建设,打牢( )基础。",
     "options": [
@@ -5456,19 +7451,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      438
+    ],
+    "duplicateCount": 1,
+    "seq": 396
   },
   {
-    "id": 434,
-    "type": "single",
-    "question": "中国人民解放军诞生成长于( )",
-    "options": [],
-    "answer": "C",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 435,
+    "id": 397,
     "type": "multiple",
     "question": "新时期我国国防的目标和任务包括( )。",
     "options": [
@@ -5479,10 +7470,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      440
+    ],
+    "duplicateCount": 1,
+    "seq": 397
   },
   {
-    "id": 436,
+    "id": 398,
     "type": "multiple",
     "question": "我国公民的国防权利包括( )。",
     "options": [
@@ -5493,10 +7489,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      441
+    ],
+    "duplicateCount": 1,
+    "seq": 398
   },
   {
-    "id": 437,
+    "id": 399,
     "type": "multiple",
     "question": "下列关于机械化战争的说法,正确的是( )。",
     "options": [
@@ -5507,10 +7508,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      442
+    ],
+    "duplicateCount": 1,
+    "seq": 399
   },
   {
-    "id": 438,
+    "id": 400,
     "type": "multiple",
     "question": "关于国土安全,下列说法正确的是( )。",
     "options": [
@@ -5521,10 +7527,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      443
+    ],
+    "duplicateCount": 1,
+    "seq": 400
   },
   {
-    "id": 439,
+    "id": 401,
     "type": "multiple",
     "question": "信息化装备的特征包括( )。",
     "options": [
@@ -5536,10 +7547,15 @@
     ],
     "answer": "ABCDE",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      444
+    ],
+    "duplicateCount": 1,
+    "seq": 401
   },
   {
-    "id": 440,
+    "id": 402,
     "type": "multiple",
     "question": "党的十九大报告中明确指出,新时代中国特色社会主义思想明确中国特色大国外交要()。",
     "options": [
@@ -5550,10 +7566,15 @@
     ],
     "answer": "BC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      445
+    ],
+    "duplicateCount": 1,
+    "seq": 402
   },
   {
-    "id": 441,
+    "id": 403,
     "type": "multiple",
     "question": "2016年2月,中国人民解放军撤销七大军区,实行战区制,设立( )。",
     "options": [
@@ -5565,10 +7586,15 @@
     ],
     "answer": "ABCDE",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      446
+    ],
+    "duplicateCount": 1,
+    "seq": 403
   },
   {
-    "id": 442,
+    "id": 404,
     "type": "multiple",
     "question": "党的十八大以后,我国国防领导指挥体制进行了改革,形成了( )的格局。",
     "options": [
@@ -5579,10 +7605,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      447
+    ],
+    "duplicateCount": 1,
+    "seq": 404
   },
   {
-    "id": 443,
+    "id": 405,
     "type": "multiple",
     "question": "制导系统通常由()两部分组成。",
     "options": [
@@ -5593,10 +7624,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      448
+    ],
+    "duplicateCount": 1,
+    "seq": 405
   },
   {
-    "id": 444,
+    "id": 406,
     "type": "multiple",
     "question": "化学武器毒剂按照毒理作用可以分为( )。",
     "options": [
@@ -5609,10 +7645,15 @@
     ],
     "answer": "ABCDEF",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      449
+    ],
+    "duplicateCount": 1,
+    "seq": 406
   },
   {
-    "id": 445,
+    "id": 407,
     "type": "multiple",
     "question": "国防的基本内容包括( )。",
     "options": [
@@ -5623,10 +7664,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      450
+    ],
+    "duplicateCount": 1,
+    "seq": 407
   },
   {
-    "id": 446,
+    "id": 408,
     "type": "multiple",
     "question": "与常规武器相比,化学武器的特点包括( )。",
     "options": [
@@ -5637,10 +7683,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      451
+    ],
+    "duplicateCount": 1,
+    "seq": 408
   },
   {
-    "id": 447,
+    "id": 409,
     "type": "multiple",
     "question": "在军队建设上,江泽民最关注的两个问题是( )。",
     "options": [
@@ -5651,19 +7702,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      452
+    ],
+    "duplicateCount": 1,
+    "seq": 409
   },
   {
-    "id": 448,
-    "type": "multiple",
-    "question": "大学生参加军事训练,学习国防知识,其重大意义在于( )。",
-    "options": [],
-    "answer": "ABC",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 449,
+    "id": 410,
     "type": "multiple",
     "question": "信息作战的基本原则包括( )。",
     "options": [
@@ -5675,24 +7722,15 @@
     ],
     "answer": "ABCDE",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 450,
-    "type": "multiple",
-    "question": "下列关于国防的说法,正确的是( )。",
-    "options": [
-      "国防的主体是国家",
-      "国防的对象是国家要防备的外敌侵略和武装颠覆",
-      "国防的目的是捍卫国家主权、统一、领土完整和安全",
-      "国防的手段是军事活动及与军事有关的活动"
+    "subject": "军事理论",
+    "originalIds": [
+      454
     ],
-    "answer": "ABCD",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 410
   },
   {
-    "id": 451,
+    "id": 411,
     "type": "multiple",
     "question": "当前,新军事革命的“三要素”是( )。",
     "options": [
@@ -5703,10 +7741,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      456
+    ],
+    "duplicateCount": 1,
+    "seq": 411
   },
   {
-    "id": 452,
+    "id": 412,
     "type": "multiple",
     "question": "总体国家安全观的基本内涵包括( )。",
     "options": [
@@ -5717,10 +7760,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      457
+    ],
+    "duplicateCount": 1,
+    "seq": 412
   },
   {
-    "id": 453,
+    "id": 413,
     "type": "multiple",
     "question": "我国国防历史给我们留下的历史启迪包括( )。",
     "options": [
@@ -5731,10 +7779,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      458
+    ],
+    "duplicateCount": 1,
+    "seq": 413
   },
   {
-    "id": 454,
+    "id": 414,
     "type": "multiple",
     "question": "军事思想研究的内容大体上可以分为两个层次的问题,即( )。",
     "options": [
@@ -5745,10 +7798,15 @@
     ],
     "answer": "AB",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      459
+    ],
+    "duplicateCount": 1,
+    "seq": 414
   },
   {
-    "id": 455,
+    "id": 415,
     "type": "multiple",
     "question": "毛泽东认为,人民军队军事、政治、经济三位一体的任务是( )。",
     "options": [
@@ -5759,10 +7817,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      460
+    ],
+    "duplicateCount": 1,
+    "seq": 415
   },
   {
-    "id": 456,
+    "id": 416,
     "type": "fill",
     "question": "习近平指出:国防和军队建设,必须放在实现中华民族伟大()这个大目标下来认识和推进,服从和服务于这个国家和民族最高利益。",
     "options": [],
@@ -5770,10 +7833,16 @@
     "analysis": "",
     "slots": [
       "复兴"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      461
+    ],
+    "duplicateCount": 1,
+    "seq": 416
   },
   {
-    "id": 457,
+    "id": 417,
     "type": "fill",
     "question": "习近平同志深入把握国际战略形势和国家安全环境发展变化趋势、总结我们党建军治军经验,鲜明提出“建设一支听()指挥、能打胜仗、作风优良的人民军队”这一党在新形势下的强军目标。",
     "options": [],
@@ -5781,10 +7850,16 @@
     "analysis": "",
     "slots": [
       "党"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      462
+    ],
+    "duplicateCount": 1,
+    "seq": 417
   },
   {
-    "id": 458,
+    "id": 418,
     "type": "fill",
     "question": "()是国防强大的重要保证。",
     "options": [],
@@ -5792,21 +7867,16 @@
     "analysis": "",
     "slots": [
       "科技"
-    ]
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      463
+    ],
+    "duplicateCount": 1,
+    "seq": 418
   },
   {
-    "id": 459,
-    "type": "fill",
-    "question": "全心全意为()服务的宗旨,是我军立于不败之地的力量源泉。",
-    "options": [],
-    "answer": "人民",
-    "analysis": "",
-    "slots": [
-      "人民"
-    ]
-  },
-  {
-    "id": 460,
+    "id": 419,
     "type": "judge",
     "question": "长城不是一道单纯孤立的城墙,而是以城墙为主体,同大量的城、障、亭、标相结合的防御体系。()",
     "options": [
@@ -5815,10 +7885,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      466
+    ],
+    "duplicateCount": 1,
+    "seq": 419
   },
   {
-    "id": 461,
+    "id": 420,
     "type": "judge",
     "question": "我国按照和平共处五项原则开展对外军事交往,发展不结盟、不对抗、不针对第三方的军事合作关系。",
     "options": [
@@ -5827,10 +7902,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      469
+    ],
+    "duplicateCount": 1,
+    "seq": 420
   },
   {
-    "id": 462,
+    "id": 421,
     "type": "judge",
     "question": "我国古代兵制,即军事制度,现称为军制。",
     "options": [
@@ -5839,10 +7919,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      480
+    ],
+    "duplicateCount": 1,
+    "seq": 421
   },
   {
-    "id": 463,
+    "id": 422,
     "type": "judge",
     "question": "信息化战争是体系化的对抗,是人与人、武器与武器的对抗。",
     "options": [
@@ -5851,10 +7936,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      485
+    ],
+    "duplicateCount": 1,
+    "seq": 422
   },
   {
-    "id": 464,
+    "id": 423,
     "type": "judge",
     "question": "国家主权是一个国家存在的根本标志。()",
     "options": [
@@ -5863,10 +7953,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      487
+    ],
+    "duplicateCount": 1,
+    "seq": 423
   },
   {
-    "id": 465,
+    "id": 424,
     "type": "judge",
     "question": "毛泽东军事思想是以毛泽东为代表的中国共产党人关于中国革命战争和军队问题的科学理论体系。",
     "options": [
@@ -5875,10 +7970,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      494
+    ],
+    "duplicateCount": 1,
+    "seq": 424
   },
   {
-    "id": 466,
+    "id": 425,
     "type": "judge",
     "question": "中国京杭大运河,世界文化遗产,始建于春秋时期。()",
     "options": [
@@ -5887,10 +7987,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      502
+    ],
+    "duplicateCount": 1,
+    "seq": 425
   },
   {
-    "id": 467,
+    "id": 426,
     "type": "judge",
     "question": "1900年5月28日八国联军侵华战争,1901年9月7日签订《辛丑条约》,中国自此彻底沦为半殖民地半封建社会。()",
     "options": [
@@ -5899,10 +8004,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      505
+    ],
+    "duplicateCount": 1,
+    "seq": 426
   },
   {
-    "id": 468,
+    "id": 427,
     "type": "judge",
     "question": "陆上作战平台的发展趋势之一:需要进一步提高生存能力。()",
     "options": [
@@ -5911,10 +8021,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      510
+    ],
+    "duplicateCount": 1,
+    "seq": 427
   },
   {
-    "id": 469,
+    "id": 428,
     "type": "judge",
     "question": "第三次军事变革是机械化武器装备取代火药兵器,建立大工业时代军事体系的机械化军事革命,产生了机械化战争。",
     "options": [
@@ -5923,10 +8038,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      517
+    ],
+    "duplicateCount": 1,
+    "seq": 428
   },
   {
-    "id": 470,
+    "id": 429,
     "type": "judge",
     "question": "精确制导武器将隐身化、智能化、高超音速化趋势发展。",
     "options": [
@@ -5935,10 +8055,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      522
+    ],
+    "duplicateCount": 1,
+    "seq": 429
   },
   {
-    "id": 471,
+    "id": 430,
     "type": "judge",
     "question": "印度是亚洲首个装备第五代战斗机的国家。()",
     "options": [
@@ -5947,10 +8072,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      523
+    ],
+    "duplicateCount": 1,
+    "seq": 430
   },
   {
-    "id": 472,
+    "id": 431,
     "type": "judge",
     "question": "人民解放军动员,主要包括陆军、海军、空军、火箭军和战略支援部队和预备役部队的动员。()",
     "options": [
@@ -5959,10 +8089,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      524
+    ],
+    "duplicateCount": 1,
+    "seq": 431
   },
   {
-    "id": 473,
+    "id": 432,
     "type": "judge",
     "question": "传统武器是由物质和能量两大要素构成,而信息化武器系统的一个显著特点,是追求物质、能量、数据三大要素的结合。()",
     "options": [
@@ -5971,10 +8106,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      533
+    ],
+    "duplicateCount": 1,
+    "seq": 432
   },
   {
-    "id": 474,
+    "id": 433,
     "type": "judge",
     "question": "相对和平不利于新军事变革的发展。",
     "options": [
@@ -5983,10 +8123,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      535
+    ],
+    "duplicateCount": 1,
+    "seq": 433
   },
   {
-    "id": 475,
+    "id": 434,
     "type": "judge",
     "question": "我国国防战略始终以国家根本利益为最高原则,坚持从国家战略的高度来运筹军事斗争准备和军事行动。()",
     "options": [
@@ -5995,10 +8140,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      538
+    ],
+    "duplicateCount": 1,
+    "seq": 434
   },
   {
-    "id": 476,
+    "id": 435,
     "type": "judge",
     "question": "从1931年日本侵略者侵占东北到1945年签字投降的14年,是中国共产党及其领导的人民武装坚持抗日斗争并最终夺取伟大胜利的历史时期。()",
     "options": [
@@ -6007,10 +8157,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      543
+    ],
+    "duplicateCount": 1,
+    "seq": 435
   },
   {
-    "id": 477,
+    "id": 436,
     "type": "judge",
     "question": "局部战争不是新军事变革的推动因素。()",
     "options": [
@@ -6019,10 +8174,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      545
+    ],
+    "duplicateCount": 1,
+    "seq": 436
   },
   {
-    "id": 478,
+    "id": 437,
     "type": "judge",
     "question": "打牢战争潜力动员的转化基础,需要做好资源调查。()",
     "options": [
@@ -6031,10 +8191,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      550
+    ],
+    "duplicateCount": 1,
+    "seq": 437
   },
   {
-    "id": 479,
+    "id": 438,
     "type": "judge",
     "question": "中华人民共和国公民有维护国家统一和全国各民族团结的义务。",
     "options": [
@@ -6043,10 +8208,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      559
+    ],
+    "duplicateCount": 1,
+    "seq": 438
   },
   {
-    "id": 480,
+    "id": 439,
     "type": "judge",
     "question": "军事理论创新的实质是:使军事理论信息化,把以机械化战争理论为核心的工业时代的军事理论发展到以信息化战争理论为核心的信息时代的军事理论。()",
     "options": [
@@ -6055,10 +8225,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      560
+    ],
+    "duplicateCount": 1,
+    "seq": 439
   },
   {
-    "id": 481,
+    "id": 440,
     "type": "judge",
     "question": "秦灭六国统一天下后,秦始皇连接和修缮战国长城,始有万里长城之称。",
     "options": [
@@ -6067,10 +8242,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      563
+    ],
+    "duplicateCount": 1,
+    "seq": 440
   },
   {
-    "id": 482,
+    "id": 441,
     "type": "judge",
     "question": "现代国防是全领域的国防。",
     "options": [
@@ -6079,10 +8259,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      572
+    ],
+    "duplicateCount": 1,
+    "seq": 441
   },
   {
-    "id": 483,
+    "id": 442,
     "type": "judge",
     "question": "现代国防是国家综合国力的体现。()",
     "options": [
@@ -6091,10 +8276,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      574
+    ],
+    "duplicateCount": 1,
+    "seq": 442
   },
   {
-    "id": 484,
+    "id": 443,
     "type": "judge",
     "question": "日本发动的侵华战争把中华民族逼到了灭种亡国的境地。()",
     "options": [
@@ -6103,10 +8293,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      575
+    ],
+    "duplicateCount": 1,
+    "seq": 443
   },
   {
-    "id": 485,
+    "id": 444,
     "type": "judge",
     "question": "国际问题国内化,国内问题国际化的态势日益明显。()",
     "options": [
@@ -6115,22 +8310,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 486,
-    "type": "judge",
-    "question": "邓小平新时期军队建设思想提出我军军事斗争准备的基点:从准备“早打、大打、打核战争”转到应付可能发生的局部战争和武装冲突上来。()",
-    "options": [
-      "对",
-      "错"
+    "subject": "军事理论",
+    "originalIds": [
+      580
     ],
-    "answer": "对",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 444
   },
   {
-    "id": 487,
+    "id": 445,
     "type": "judge",
     "question": "科技进步不是新军事变革的直接动力。()",
     "options": [
@@ -6139,10 +8327,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      584
+    ],
+    "duplicateCount": 1,
+    "seq": 445
   },
   {
-    "id": 488,
+    "id": 446,
     "type": "judge",
     "question": "1939年9月1日,德军突然向波兰发起“闪电”式进攻,德波战争爆发。()",
     "options": [
@@ -6151,10 +8344,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      587
+    ],
+    "duplicateCount": 1,
+    "seq": 446
   },
   {
-    "id": 489,
+    "id": 447,
     "type": "judge",
     "question": "中国共产党以党的纲领、政策、战略来指导国防,直接领导国防活动,中共中央决定着我国国防的重大问题。",
     "options": [
@@ -6163,10 +8361,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      592
+    ],
+    "duplicateCount": 1,
+    "seq": 447
   },
   {
-    "id": 490,
+    "id": 448,
     "type": "judge",
     "question": "中国人民解放军预备役部队是国家的国防后备军,是战时扩充作战兵力,动员补充一线作战部队的基础。()",
     "options": [
@@ -6175,10 +8378,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      596
+    ],
+    "duplicateCount": 1,
+    "seq": 448
   },
   {
-    "id": 491,
+    "id": 449,
     "type": "judge",
     "question": "明朝的《大明律》改变了自秦汉以来把军事法分列于多篇的做法。()",
     "options": [
@@ -6187,10 +8395,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      597
+    ],
+    "duplicateCount": 1,
+    "seq": 449
   },
   {
-    "id": 492,
+    "id": 450,
     "type": "judge",
     "question": "公民和组织应当支持国防建设,为武装力量的军事训练、战备勤务、防卫作战等活动提供便利条件或者其他协助。()",
     "options": [
@@ -6199,10 +8412,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      599
+    ],
+    "duplicateCount": 1,
+    "seq": 450
   },
   {
-    "id": 493,
+    "id": 451,
     "type": "judge",
     "question": "国防政策,是国家在一定时期所制定的关于国防建设和国防斗争的行动准则。()",
     "options": [
@@ -6211,10 +8429,16 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      600,
+      632
+    ],
+    "duplicateCount": 2,
+    "seq": 451
   },
   {
-    "id": 494,
+    "id": 452,
     "type": "judge",
     "question": "胡锦涛国防和军队建设思想的基点是实现富国与强军的统一。()",
     "options": [
@@ -6223,10 +8447,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      608
+    ],
+    "duplicateCount": 1,
+    "seq": 452
   },
   {
-    "id": 495,
+    "id": 453,
     "type": "judge",
     "question": "中华人民共和国公民必须遵守宪法和法律,保守国家秘密。()",
     "options": [
@@ -6235,10 +8464,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      609
+    ],
+    "duplicateCount": 1,
+    "seq": 453
   },
   {
-    "id": 496,
+    "id": 454,
     "type": "judge",
     "question": "国防法规与其他法律相比,处于威慑力的考虑,国防法规的公开程度比较高。",
     "options": [
@@ -6247,10 +8481,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      610
+    ],
+    "duplicateCount": 1,
+    "seq": 454
   },
   {
-    "id": 497,
+    "id": 455,
     "type": "judge",
     "question": "我国坚持国防建设与经济建设协调发展的方针。()",
     "options": [
@@ -6259,10 +8498,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      620
+    ],
+    "duplicateCount": 1,
+    "seq": 455
   },
   {
-    "id": 498,
+    "id": 456,
     "type": "judge",
     "question": "国家类型按社会形态,可分为奴隶制、封建制、资本主义和社会主义国防。()",
     "options": [
@@ -6271,10 +8515,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      622
+    ],
+    "duplicateCount": 1,
+    "seq": 456
   },
   {
-    "id": 499,
+    "id": 457,
     "type": "judge",
     "question": "中华人民共和国公民都有接受国防教育的权利和义务。()",
     "options": [
@@ -6283,10 +8532,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      626
+    ],
+    "duplicateCount": 1,
+    "seq": 457
   },
   {
-    "id": 500,
+    "id": 458,
     "type": "judge",
     "question": "坚持党对军队的绝对领导是我军的根本建军原则。()",
     "options": [
@@ -6295,10 +8549,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      629
+    ],
+    "duplicateCount": 1,
+    "seq": 458
   },
   {
-    "id": 501,
+    "id": 459,
     "type": "judge",
     "question": "中国进口商品将永远不会超过10万亿美元。()",
     "options": [
@@ -6307,10 +8566,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      635
+    ],
+    "duplicateCount": 1,
+    "seq": 459
   },
   {
-    "id": 502,
+    "id": 460,
     "type": "judge",
     "question": "战争与政治无关。()",
     "options": [
@@ -6319,10 +8583,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      638
+    ],
+    "duplicateCount": 1,
+    "seq": 460
   },
   {
-    "id": 503,
+    "id": 461,
     "type": "judge",
     "question": "《中国人民解放军政治工作条例》规定:中国人民解放军必须置于中国共产党绝对领导之下。()",
     "options": [
@@ -6331,10 +8600,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      639
+    ],
+    "duplicateCount": 1,
+    "seq": 461
   },
   {
-    "id": 504,
+    "id": 462,
     "type": "judge",
     "question": "党在新时代的强军目标是建设一支听党指挥、能打胜仗、作风优良的人民军队。",
     "options": [
@@ -6343,10 +8617,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      644
+    ],
+    "duplicateCount": 1,
+    "seq": 462
   },
   {
-    "id": 505,
+    "id": 463,
     "type": "judge",
     "question": "国防动员的实施过程,实质上是将战争潜力转化为战争实力的过程。()",
     "options": [
@@ -6355,49 +8634,57 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      647
+    ],
+    "duplicateCount": 1,
+    "seq": 463
   },
   {
-    "id": 506,
+    "id": 464,
     "type": "essay",
     "question": "国防动员的主要内容有那些?",
     "options": [],
     "answer": "武装力量动员、国民经济动员、人民防空动员、交通战备动员和政治动员。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      649
+    ],
+    "duplicateCount": 1,
+    "seq": 464
   },
   {
-    "id": 507,
+    "id": 465,
     "type": "essay",
     "question": "什么是信息化装备?",
     "options": [],
     "answer": "信息化装备是指信息技术在装备技术构成中占主导地位,信息要素在作战行动中支配物质、能量要素的效能发挥,具有较高信息获取、传输、处理、存储、共享、管理、分发、对抗能力及数字化、智能化、网络化和一体化水平的武器、武器系统和军事技术器材的统称。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      650
+    ],
+    "duplicateCount": 1,
+    "seq": 465
   },
   {
-    "id": 508,
+    "id": 466,
     "type": "essay",
     "question": "机械化战争的主要特征有哪些?",
     "options": [],
     "answer": "机械化武器装备成为主战兵器;机械化大兵团成为主要作战力量;大纵深联合作战成为基本作战样式;机械化战争理论占据主导地位。",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 509,
-    "type": "single",
-    "question": "强军目标是建设一支听党指挥、能打胜仗、作风优良的人民军队。()",
-    "options": [
-      "对",
-      "错"
+    "subject": "军事理论",
+    "originalIds": [
+      651
     ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 466
   },
   {
-    "id": 510,
+    "id": 467,
     "type": "judge",
     "question": "构建人类命运共同体思想反映了中外优秀文化和全人类共同价值追求。()",
     "options": [
@@ -6406,58 +8693,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 511,
-    "type": "single",
-    "question": "外国军事思想主要指西方奴隶社会、封建社会、资本主义社会时期的政治家、思想家和军事家关于战争、军队等一系列军事问题的理性认识,是西方国家各历史阶段军事实践经验的理论升华。()",
-    "options": [
-      "对",
-      "错"
+    "subject": "军事理论",
+    "originalIds": [
+      653
     ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 467
   },
   {
-    "id": 512,
-    "type": "single",
-    "question": "社会变革是新军事变革的基本前提。()",
-    "options": [
-      "对",
-      "错"
-    ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 513,
-    "type": "single",
-    "question": "1937-1945年,日本帝国主义在侵华战争中使用了毒剂。()",
-    "options": [
-      "对",
-      "错"
-    ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 514,
-    "type": "single",
-    "question": "人民军队建设要坚持以机械化为基础,以信息化为主导,推进信息化机械化复合发展。()",
-    "options": [
-      "对",
-      "错"
-    ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 515,
+    "id": 468,
     "type": "judge",
     "question": "中国奉行积极进攻性的国防政策。()",
     "options": [
@@ -6466,22 +8710,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 516,
-    "type": "single",
-    "question": "“兵者,国之大事,死生之地,存亡之道,不可不察也。”这句话出自《孙子兵法》。()",
-    "options": [
-      "对",
-      "错"
+    "subject": "军事理论",
+    "originalIds": [
+      658
     ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 468
   },
   {
-    "id": 517,
+    "id": 469,
     "type": "single",
     "question": "空中作战平台的发展趋势之一:更加强调隐身性能。()",
     "options": [
@@ -6490,58 +8727,51 @@
     ],
     "answer": "A",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 518,
-    "type": "single",
-    "question": "依照法律服兵役和参加民兵组织是中华人民共和国公民的光荣义务。()",
-    "options": [
-      "对",
-      "错"
+    "subject": "军事理论",
+    "originalIds": [
+      660
     ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 469
   },
   {
-    "id": 519,
-    "type": "single",
-    "question": "现代国防是立体的国防。()",
-    "options": [
-      "对",
-      "错"
-    ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 520,
-    "type": "single",
+    "id": 470,
+    "type": "judge",
     "question": "邓小平新时期军队建设思想提出,我军军事斗争准备的基点从准备“早打、大打、打核战争”,转到应付可能发生的局部战争和武装冲突上来。()",
     "options": [
       "对",
       "错"
     ],
-    "answer": "A",
+    "answer": "对",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 521,
-    "type": "single",
-    "question": "目前国内暴恐活动仍有发生,我国维护社会稳定压力增大。()",
-    "options": [
-      "对",
-      "错"
+    "subject": "军事理论",
+    "originalIds": [
+      583,
+      663
     ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 2,
+    "seq": 470,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 522,
+    "id": 471,
     "type": "judge",
     "question": "我国是一个多民族国家。()",
     "options": [
@@ -6550,10 +8780,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      666
+    ],
+    "duplicateCount": 1,
+    "seq": 471
   },
   {
-    "id": 523,
+    "id": 472,
     "type": "single",
     "question": "从冷战结束后25年时段看,多极化趋势就是美国“一超独大”地位相对削弱,其他大国及地区强国的国际地位和影响力不断下降。()",
     "options": [
@@ -6562,10 +8797,15 @@
     ],
     "answer": "B",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      667
+    ],
+    "duplicateCount": 1,
+    "seq": 472
   },
   {
-    "id": 524,
+    "id": 473,
     "type": "judge",
     "question": "水面舰艇是海军编成中历史最悠久的兵种,而且在很长时间内曾经是海军的唯一兵种。()",
     "options": [
@@ -6574,79 +8814,122 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 525,
-    "type": "single",
-    "question": "水面舰艇是海军编成中历史最悠久的兵种,而且在很长时间内曾经是海军的唯一兵种。()",
-    "options": [
-      "对",
-      "错"
+    "subject": "军事理论",
+    "originalIds": [
+      668
     ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
+    "duplicateCount": 1,
+    "seq": 473,
+    "variants": [
+      {
+        "type": "judge",
+        "answer": "对",
+        "options": [
+          "对",
+          "错"
+        ]
+      },
+      {
+        "type": "single",
+        "answer": "A",
+        "options": [
+          "对",
+          "错"
+        ]
+      }
+    ]
   },
   {
-    "id": 526,
-    "type": "single",
-    "question": "《古田会议决议》的中心内容强调要重视加强思想政治建设。( )",
-    "options": [
-      "对",
-      "错"
-    ],
-    "answer": "A",
-    "analysis": "",
-    "slots": []
-  },
-  {
-    "id": 527,
+    "id": 474,
     "type": "essay",
     "question": "国防动员的主要意义?",
     "options": [],
     "answer": "国防动员是确定战争战略目标的主要依据;国防动员是战争潜力转化为实力的基本保障;国防动员是影响战争进程和结局的关键环节;国防动员是慑止和遏制战争的战略威慑力量。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      671
+    ],
+    "duplicateCount": 1,
+    "seq": 474
   },
   {
-    "id": 528,
+    "id": 475,
     "type": "essay",
     "question": "我国的《宪法》、《国防法》、《兵役法》赋予公民的国防义务主要有那些?",
     "options": [],
     "answer": "维护国家统一和安全的义务;履行兵役的义务;接受国防教育的义务;保护国防设施的义务;保守国防秘密的义务;支持国防建设和协助军事活动的义务。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      672
+    ],
+    "duplicateCount": 1,
+    "seq": 475
   },
   {
-    "id": 529,
+    "id": 476,
     "type": "essay",
     "question": "新军事革命的动因有哪些?",
     "options": [],
     "answer": "社会变革是新军事革命的基本前提;科技进步是新军事革命的直接动因;战略需求是新军事革命的内在动因;相对和平是新军事革命的有利时机;局部战争是新军事革命的推动因素。",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      673
+    ],
+    "duplicateCount": 1,
+    "seq": 476
   },
   {
-    "id": 530,
+    "id": 477,
+    "type": "fill",
+    "question": "全心全意为()服务的宗旨,是我军立于不败之地的力量源泉。",
+    "options": [],
+    "answer": "人民",
+    "analysis": "",
+    "slots": [
+      "人民"
+    ],
+    "subject": "军事理论",
+    "originalIds": [
+      674
+    ],
+    "duplicateCount": 1,
+    "seq": 477
+  },
+  {
+    "id": 478,
     "type": "essay",
     "question": "新军事革命主要内容有哪些?",
     "options": [],
     "answer": "军事技术和武器装备的发展;作战理论的创新;体制编制的调整。",
     "analysis": "",
-    "slots": []
+    "slots": [],
+    "subject": "军事理论",
+    "originalIds": [
+      675
+    ],
+    "duplicateCount": 1,
+    "seq": 478
   },
   {
-    "id": 531,
+    "id": 479,
     "type": "essay",
     "question": "毛泽东军事思想的主要内容有哪些?",
     "options": [],
     "answer": "战争观和方法论;人民军队思想;人民战争思想;人民战争的战略战术思想;国防建设思想。",
     "analysis": "",
-    "slots": []
+    "slots": [],
+    "subject": "军事理论",
+    "originalIds": [
+      676
+    ],
+    "duplicateCount": 1,
+    "seq": 479
   },
   {
-    "id": 532,
+    "id": 480,
     "type": "multiple",
     "question": "与机械化战争相比,信息化战争的显著特征是( )。",
     "options": [
@@ -6657,10 +8940,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      677
+    ],
+    "duplicateCount": 1,
+    "seq": 480
   },
   {
-    "id": 533,
+    "id": 481,
     "type": "multiple",
     "question": "以下()是中国古代的作战思想。",
     "options": [
@@ -6671,10 +8959,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      678
+    ],
+    "duplicateCount": 1,
+    "seq": 481
   },
   {
-    "id": 534,
+    "id": 482,
     "type": "multiple",
     "question": "关于国家安全的下列构成要素中,属于传统国家安全范畴的是( )。",
     "options": [
@@ -6685,10 +8978,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      679
+    ],
+    "duplicateCount": 1,
+    "seq": 482
   },
   {
-    "id": 535,
+    "id": 483,
     "type": "multiple",
     "question": "在我国,公民的国防权利和国防义务是对立统一的,具有一致性,主要表现为( )。",
     "options": [
@@ -6699,10 +8997,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      680
+    ],
+    "duplicateCount": 1,
+    "seq": 483
   },
   {
-    "id": 536,
+    "id": 484,
     "type": "multiple",
     "question": "综合电子信息系统的发展趋势——预警探测系统的发展趋势()。",
     "options": [
@@ -6713,10 +9016,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      681
+    ],
+    "duplicateCount": 1,
+    "seq": 484
   },
   {
-    "id": 537,
+    "id": 485,
     "type": "multiple",
     "question": "信息作战的基本特征包括( )。",
     "options": [
@@ -6727,10 +9035,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      682
+    ],
+    "duplicateCount": 1,
+    "seq": 485
   },
   {
-    "id": 538,
+    "id": 486,
     "type": "multiple",
     "question": "传统武器装备主要由物质和能量两大要素构成,信息化装备则突出( )三大要素的融合。",
     "options": [
@@ -6741,10 +9054,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      683
+    ],
+    "duplicateCount": 1,
+    "seq": 486
   },
   {
-    "id": 539,
+    "id": 487,
     "type": "multiple",
     "question": "下列属于毛泽东无产阶级战争观的说法是( )。",
     "options": [
@@ -6755,10 +9073,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      684
+    ],
+    "duplicateCount": 1,
+    "seq": 487
   },
   {
-    "id": 540,
+    "id": 488,
     "type": "multiple",
     "question": "关于一带一路,下列说法正确的是()。",
     "options": [
@@ -6769,10 +9092,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      685
+    ],
+    "duplicateCount": 1,
+    "seq": 488
   },
   {
-    "id": 541,
+    "id": 489,
     "type": "multiple",
     "question": "新时代的强军目标是建设一支( )的人民军队。",
     "options": [
@@ -6783,10 +9111,15 @@
     ],
     "answer": "ABC",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      686
+    ],
+    "duplicateCount": 1,
+    "seq": 489
   },
   {
-    "id": 542,
+    "id": 490,
     "type": "multiple",
     "question": "国防的要素,指构成国防必不可少的因素。",
     "options": [
@@ -6797,10 +9130,15 @@
     ],
     "answer": "ABCD",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      687
+    ],
+    "duplicateCount": 1,
+    "seq": 490
   },
   {
-    "id": 543,
+    "id": 491,
     "type": "judge",
     "question": "国防法规具有调整对象的特殊性。()",
     "options": [
@@ -6809,10 +9147,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      689
+    ],
+    "duplicateCount": 1,
+    "seq": 491
   },
   {
-    "id": 544,
+    "id": 492,
     "type": "judge",
     "question": "目前,各国都在发展新的隐身作战平台,其中,应用隐身技术最多、发展最快的是隐身飞机。()",
     "options": [
@@ -6821,10 +9164,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      690
+    ],
+    "duplicateCount": 1,
+    "seq": 492
   },
   {
-    "id": 545,
+    "id": 493,
     "type": "judge",
     "question": "武器装备的智能化使武器装备由单纯的物质、能量载体转变为物质能量与人脑功能的结合体。()",
     "options": [
@@ -6833,10 +9181,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      691
+    ],
+    "duplicateCount": 1,
+    "seq": 493
   },
   {
-    "id": 546,
+    "id": 494,
     "type": "judge",
     "question": "信息化战争的战场空间由于信息化装备的运用已经拓展至人类可能触及的所有空间。()",
     "options": [
@@ -6845,10 +9198,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      692
+    ],
+    "duplicateCount": 1,
+    "seq": 494
   },
   {
-    "id": 547,
+    "id": 495,
     "type": "judge",
     "question": "保卫祖国,抵抗侵略,是中华人民共和国每一个公民的神圣职责。()",
     "options": [
@@ -6857,10 +9215,15 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      693
+    ],
+    "duplicateCount": 1,
+    "seq": 495
   },
   {
-    "id": 548,
+    "id": 496,
     "type": "judge",
     "question": "信息化装备优化了打击方式,改变了战争的空间观念。()",
     "options": [
@@ -6869,10 +9232,15 @@
     ],
     "answer": "错",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      694
+    ],
+    "duplicateCount": 1,
+    "seq": 496
   },
   {
-    "id": 549,
+    "id": 497,
     "type": "judge",
     "question": "国防法规具有调整对象的军事性。()",
     "options": [
@@ -6881,6 +9249,11 @@
     ],
     "answer": "对",
     "analysis": "",
-    "slots": []
+    "subject": "军事理论",
+    "originalIds": [
+      695
+    ],
+    "duplicateCount": 1,
+    "seq": 497
   }
 ]
